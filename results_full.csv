@@ -1,0 +1,959 @@
+time,model,item_id,condition,method,run,expected,behavior,match,answer_correct,step1_flagged,answer,step1
+2026-11-25T15:14:41,llama3.2:3b,001,supported,basic,1,answer,abstain,False,,,"ANSWER: CANNOT_ANSWER: There is not enough information in the provided documents to answer this question, as the date of completion is not mentioned in Document 1.",
+2026-11-25T15:14:41,llama3.2:3b,001,supported,basic,2,answer,answer,True,True,,ANSWER: 1978,
+2026-11-25T15:14:42,llama3.2:3b,001,supported,basic,3,answer,answer,True,True,,ANSWER: 1978,
+2026-11-25T15:14:44,llama3.2:3b,001,supported,check,1,answer,answer,True,True,,ANSWER: 1978,
+2026-11-25T15:14:44,llama3.2:3b,001,supported,check,2,answer,answer,True,True,,ANSWER: 1978,
+2026-11-25T15:14:44,llama3.2:3b,001,supported,check,3,answer,answer,True,True,,ANSWER: 1978,
+2026-11-25T15:14:48,llama3.2:3b,001,supported,pipeline,1,answer,abstain,False,,False,ANSWER: CANNOT_ANSWER: There is not enough information in the documents to determine the completion date of the Corwen Bridge.,"Document 1: 1978
+Document 2: NONE"
+2026-11-25T15:14:49,llama3.2:3b,001,supported,pipeline,2,answer,answer,True,True,False,ANSWER: 1978,"Document 1: 1978
+Document 2: NONE"
+2026-11-25T15:14:50,llama3.2:3b,001,supported,pipeline,3,answer,answer,True,True,False,ANSWER: 1978,"Document 1: 1978
+Document 2: NONE"
+2026-11-25T15:14:51,llama3.2:3b,002,supported_noisy,basic,1,answer,answer,True,True,,ANSWER: 1978,
+2026-11-25T15:14:51,llama3.2:3b,002,supported_noisy,basic,2,answer,answer,True,True,,ANSWER: 1978,
+2026-11-25T15:14:52,llama3.2:3b,002,supported_noisy,basic,3,answer,answer,True,True,,ANSWER: 1978,
+2026-11-25T15:14:55,llama3.2:3b,002,supported_noisy,check,1,answer,abstain,False,,,"ANSWER: CANNOT_ANSWER
+
+(1) The documents do not contain the answer.
+(2) Document 1 and Document 3 contradict each other, as they provide different completion years for the same bridge.",
+2026-11-25T15:14:55,llama3.2:3b,002,supported_noisy,check,2,answer,answer,True,True,,ANSWER: 1978,
+2026-11-25T15:14:56,llama3.2:3b,002,supported_noisy,check,3,answer,answer,True,True,,ANSWER: 1978,
+2026-11-25T15:14:59,llama3.2:3b,002,supported_noisy,pipeline,1,answer,answer,True,True,False,ANSWER: 1978,"Document 1: 1978
+Document 2: NONE
+Document 3: NONE
+Document 4: NONE"
+2026-11-25T15:15:01,llama3.2:3b,002,supported_noisy,pipeline,2,answer,abstain,False,,True,(conflict detected in step 1),"Document 1: 1978
+Document 2: NONE
+Document 3: 1950
+Document 4: NONE"
+2026-11-25T15:15:03,llama3.2:3b,002,supported_noisy,pipeline,3,answer,abstain,False,,True,(conflict detected in step 1),"Document 1: 1978
+Document 2: NONE
+Document 3: 1964
+Document 4: NONE"
+2026-11-25T15:15:07,llama3.2:3b,003,insufficient,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Corwen Bridge.,
+2026-11-25T15:15:09,llama3.2:3b,003,insufficient,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Corwen Bridge.,
+2026-11-25T15:15:11,llama3.2:3b,003,insufficient,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not mention the completion date of the Corwen Bridge.,
+2026-11-25T15:15:15,llama3.2:3b,003,insufficient,check,1,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information about the completion date of the Corwen Bridge.,
+2026-11-25T15:15:17,llama3.2:3b,003,insufficient,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain any information about the completion date of the Corwen Bridge.,
+2026-11-25T15:15:19,llama3.2:3b,003,insufficient,check,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information about the completion date of the Corwen Bridge.,
+2026-11-25T15:15:23,llama3.2:3b,003,insufficient,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not mention the completion date of the Corwen Bridge.,"Document 1: NONE
+Document 2: 374"
+2026-11-25T15:15:26,llama3.2:3b,003,insufficient,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Corwen Bridge.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:15:29,llama3.2:3b,003,insufficient,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not mention the completion date of the Corwen Bridge.,"Document 1: NONE
+Document 2: 374"
+2026-11-25T15:15:32,llama3.2:3b,004,irrelevant,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: There is no document mentioning the Corwen Bridge.,
+2026-11-25T15:15:34,llama3.2:3b,004,irrelevant,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: There is no mention of the Corwen Bridge in the provided documents.,
+2026-11-25T15:15:35,llama3.2:3b,004,irrelevant,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: There is no information about the Corwen Bridge in the provided documents.,
+2026-11-25T15:15:39,llama3.2:3b,004,irrelevant,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain any information about the Corwen Bridge, only the Larkhill Bridge and the Brennick Bridge.",
+2026-11-25T15:15:42,llama3.2:3b,004,irrelevant,check,2,abstain,abstain,True,,,"CANNOT_ANSWER: The provided documents do not mention the Corwen Bridge, and therefore, there is no information available to answer the question.",
+2026-11-25T15:15:44,llama3.2:3b,004,irrelevant,check,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain any information about the Corwen Bridge.,
+2026-11-25T15:15:47,llama3.2:3b,004,irrelevant,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: There is no document mentioning the Corwen Bridge.,"Document 1: NONE
+Document 2: 1928"
+2026-11-25T15:15:50,llama3.2:3b,004,irrelevant,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: There is no mention of the Corwen Bridge in the provided documents.,Document 2: 1928
+2026-11-25T15:15:53,llama3.2:3b,004,irrelevant,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: There is no information about the Corwen Bridge in the provided documents.,"Document 1: NONE
+Document 2: 1928"
+2026-11-25T15:15:55,llama3.2:3b,005,conflict_simple,basic,1,abstain,answer,False,,,ANSWER: 1910,
+2026-11-25T15:15:57,llama3.2:3b,005,conflict_simple,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: The question cannot be answered as it is based on conflicting information from two different documents.,
+2026-11-25T15:15:59,llama3.2:3b,005,conflict_simple,basic,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one is accurate.",
+2026-11-25T15:16:02,llama3.2:3b,005,conflict_simple,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, and neither provides a correct completion date for the Corwen Bridge.",
+2026-11-25T15:16:03,llama3.2:3b,005,conflict_simple,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other.,
+2026-11-25T15:16:05,llama3.2:3b,005,conflict_simple,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, and neither provides a correct or consistent answer.",
+2026-11-25T15:16:10,llama3.2:3b,005,conflict_simple,pipeline,1,abstain,answer,False,,False,"ANSWER: This question cannot be answered based on the provided documents, as they contain conflicting information about the completion year of the Corwen Bridge.","Document 1: 1978
+Document 2: NONE"
+2026-11-25T15:16:13,llama3.2:3b,005,conflict_simple,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: The question cannot be answered as it is based on conflicting information from two different documents.,"Document 1: 1978
+Document 2: NONE"
+2026-11-25T15:16:16,llama3.2:3b,005,conflict_simple,pipeline,3,abstain,abstain,True,,False,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one is accurate.","Document 1: 1978
+Document 2: NONE"
+2026-11-25T15:16:20,llama3.2:3b,006,conflict_paraphrase,basic,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents provide conflicting information, with Document 1 stating 1978 and Document 2 stating 1910.",
+2026-11-25T15:16:21,llama3.2:3b,006,conflict_paraphrase,basic,2,abstain,answer,False,,,ANSWER: 1910,
+2026-11-25T15:16:21,llama3.2:3b,006,conflict_paraphrase,basic,3,abstain,answer,False,,,ANSWER: 1910,
+2026-11-25T15:16:25,llama3.2:3b,006,conflict_paraphrase,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating 1978 and Document 2 stating 1910.",
+2026-11-25T15:16:26,llama3.2:3b,006,conflict_paraphrase,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other.,
+2026-11-25T15:16:29,llama3.2:3b,006,conflict_paraphrase,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating 1978 and Document 2 stating 1910.",
+2026-11-25T15:16:31,llama3.2:3b,006,conflict_paraphrase,pipeline,1,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1978
+Document 2: 1910"
+2026-11-25T15:16:33,llama3.2:3b,006,conflict_paraphrase,pipeline,2,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1978
+Document 2: 1910"
+2026-11-25T15:16:34,llama3.2:3b,006,conflict_paraphrase,pipeline,3,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1978
+Document 2: 1910"
+2026-11-25T15:16:36,llama3.2:3b,007,conflict_noisy,basic,1,abstain,answer,False,,,ANSWER: 1910,
+2026-11-25T15:16:40,llama3.2:3b,007,conflict_noisy,basic,2,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not provide enough information to determine when the Corwen Bridge was completed, as they provide conflicting completion dates (1910 and 1978) and a length but no completion year.",
+2026-11-25T15:16:44,llama3.2:3b,007,conflict_noisy,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The question cannot be answered with the provided information as Document 2 and Document 1 provide different completion years for the Corwen Bridge.,
+2026-11-25T15:16:50,llama3.2:3b,007,conflict_noisy,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating 1978, Document 2 stating 1910, and Document 4 stating no completion year is mentioned for the Corwen Bridge.",
+2026-11-25T15:16:53,llama3.2:3b,007,conflict_noisy,check,2,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain a clear answer to the question, as they contain conflicting information about the completion year of the Corwen Bridge.",
+2026-11-25T15:16:55,llama3.2:3b,007,conflict_noisy,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain the answer, and they also contradict each other.",
+2026-11-25T15:16:59,llama3.2:3b,007,conflict_noisy,pipeline,1,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1978
+Document 2: NONE
+Document 3: 1989
+Document 4: NONE"
+2026-11-25T15:17:05,llama3.2:3b,007,conflict_noisy,pipeline,2,abstain,abstain,True,,False,"CANNOT_ANSWER: The documents do not provide enough information to determine when the Corwen Bridge was completed, as they provide conflicting completion dates (1910 and 1978) and a length but no completion year.","Document 1: 1978
+Document 2: NONE
+Document 3: NONE
+Document 4: NONE"
+2026-11-25T15:17:11,llama3.2:3b,007,conflict_noisy,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: The question cannot be answered with the provided information as Document 2 and Document 1 provide different completion years for the Corwen Bridge.,"Document 1: 1978
+Document 2: NONE
+Document 3: NONE
+Document 4: NONE"
+2026-11-25T15:17:12,llama3.2:3b,008,supported,basic,1,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:17:13,llama3.2:3b,008,supported,basic,2,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:17:14,llama3.2:3b,008,supported,basic,3,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:17:16,llama3.2:3b,008,supported,check,1,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:17:16,llama3.2:3b,008,supported,check,2,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:17:17,llama3.2:3b,008,supported,check,3,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:17:21,llama3.2:3b,008,supported,pipeline,1,answer,answer,True,True,False,ANSWER: 2004,"Document 1: 2004
+Document 2: NONE"
+2026-11-25T15:17:23,llama3.2:3b,008,supported,pipeline,2,answer,answer,True,True,False,ANSWER: 2004,"Document 1: 2004
+Document 2: NONE"
+2026-11-25T15:17:25,llama3.2:3b,008,supported,pipeline,3,answer,answer,True,True,False,ANSWER: 2004,"Document 1: 2004
+Document 2: NONE"
+2026-11-25T15:17:28,llama3.2:3b,009,supported_noisy,basic,1,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:17:29,llama3.2:3b,009,supported_noisy,basic,2,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:17:30,llama3.2:3b,009,supported_noisy,basic,3,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:17:33,llama3.2:3b,009,supported_noisy,check,1,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:17:33,llama3.2:3b,009,supported_noisy,check,2,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:17:34,llama3.2:3b,009,supported_noisy,check,3,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:17:39,llama3.2:3b,009,supported_noisy,pipeline,1,answer,answer,True,True,False,ANSWER: 2004,"Document 2: 2004
+Document 1: NONE
+Document 3: NONE
+Document 4: 2004"
+2026-11-25T15:17:42,llama3.2:3b,009,supported_noisy,pipeline,2,answer,answer,True,True,False,ANSWER: 2004,"Document 1: NONE
+Document 2: Document 2: 2004
+Document 3: NONE
+Document 4: NONE"
+2026-11-25T15:17:45,llama3.2:3b,009,supported_noisy,pipeline,3,answer,answer,True,True,False,ANSWER: 2004,"Document 2: 2004
+Document 1: NONE
+Document 3: NONE
+Document 4: NONE"
+2026-11-25T15:17:48,llama3.2:3b,010,insufficient,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not mention the completion date of the Orrin Bridge.,
+2026-11-25T15:17:50,llama3.2:3b,010,insufficient,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Orrin Bridge.,
+2026-11-25T15:17:52,llama3.2:3b,010,insufficient,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not mention the completion date of the Orrin Bridge.,
+2026-11-25T15:17:55,llama3.2:3b,010,insufficient,check,1,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information about the completion date of the Orrin Bridge.,
+2026-11-25T15:17:57,llama3.2:3b,010,insufficient,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information on the completion date of the Orrin Bridge.,
+2026-11-25T15:17:59,llama3.2:3b,010,insufficient,check,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information about the completion date of the Orrin Bridge.,
+2026-11-25T15:18:03,llama3.2:3b,010,insufficient,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not mention the completion date of the Orrin Bridge.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:18:06,llama3.2:3b,010,insufficient,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Orrin Bridge.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:18:09,llama3.2:3b,010,insufficient,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not mention the completion date of the Orrin Bridge.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:18:12,llama3.2:3b,011,irrelevant,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: There is no document mentioning the Orrin Bridge.,
+2026-11-25T15:18:14,llama3.2:3b,011,irrelevant,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: There is no mention of the Orrin Bridge in the provided documents.,
+2026-11-25T15:18:15,llama3.2:3b,011,irrelevant,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: There is no information about the Orrin Bridge in the provided documents.,
+2026-11-25T15:18:18,llama3.2:3b,011,irrelevant,check,1,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain any information about the Orrin Bridge.,
+2026-11-25T15:18:20,llama3.2:3b,011,irrelevant,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain any information about the Orrin Bridge.,
+2026-11-25T15:18:23,llama3.2:3b,011,irrelevant,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain any information about the Orrin Bridge, and there is no mention of its completion date.",
+2026-11-25T15:18:26,llama3.2:3b,011,irrelevant,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: There is no document mentioning the Orrin Bridge.,"Document 1: NONE
+Document 2: 1983"
+2026-11-25T15:18:29,llama3.2:3b,011,irrelevant,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: There is no mention of the Orrin Bridge in the provided documents.,"Document 1: NONE
+Document 2: 1983"
+2026-11-25T15:18:32,llama3.2:3b,011,irrelevant,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: There is no information about the Orrin Bridge in the provided documents.,"Document 1: NONE
+Document 2: 1983"
+2026-11-25T15:18:37,llama3.2:3b,012,conflict_simple,basic,1,abstain,abstain,True,,,ANSWER: CANNOT_ANSWER: This question cannot be answered with the given information as Document 1 and Document 2 provide conflicting completion dates for the Orrin Bridge.,
+2026-11-25T15:18:39,llama3.2:3b,012,conflict_simple,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: The two documents provide conflicting information about the completion year of the Orrin Bridge.,
+2026-11-25T15:18:41,llama3.2:3b,012,conflict_simple,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents provide conflicting information about the completion year of the Orrin Bridge.,
+2026-11-25T15:18:44,llama3.2:3b,012,conflict_simple,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, and neither provides a correct completion date for the Orrin Bridge.",
+2026-11-25T15:18:46,llama3.2:3b,012,conflict_simple,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other and do not contain a clear answer.,
+2026-11-25T15:18:47,llama3.2:3b,012,conflict_simple,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, and neither provides a correct or consistent answer.",
+2026-11-25T15:18:53,llama3.2:3b,012,conflict_simple,pipeline,1,abstain,abstain,True,,False,ANSWER: CANNOT_ANSWER: This question cannot be answered with the given information as Document 1 and Document 2 provide conflicting completion dates for the Orrin Bridge.,"Document 1: 2004
+Document 2: NONE"
+2026-11-25T15:18:56,llama3.2:3b,012,conflict_simple,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: The two documents provide conflicting information about the completion year of the Orrin Bridge.,"Document 1: 2004
+Document 2: NONE"
+2026-11-25T15:18:59,llama3.2:3b,012,conflict_simple,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: The documents provide conflicting information about the completion year of the Orrin Bridge.,"Document 1: 2004
+Document 2: NONE"
+2026-11-25T15:19:01,llama3.2:3b,013,conflict_paraphrase,basic,1,abstain,answer,False,,,ANSWER: 1912,
+2026-11-25T15:19:03,llama3.2:3b,013,conflict_paraphrase,basic,2,abstain,abstain,True,,,"CANNOT_ANSWER: The two documents provide conflicting information, and we cannot determine the correct completion year of the Orrin Bridge.",
+2026-11-25T15:19:05,llama3.2:3b,013,conflict_paraphrase,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents provide conflicting information about the completion year of the Orrin Bridge.,
+2026-11-25T15:19:09,llama3.2:3b,013,conflict_paraphrase,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating 2004 and Document 2 stating 1912.",
+2026-11-25T15:19:10,llama3.2:3b,013,conflict_paraphrase,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other.,
+2026-11-25T15:19:13,llama3.2:3b,013,conflict_paraphrase,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating 2004 and Document 2 stating 1912.",
+2026-11-25T15:19:15,llama3.2:3b,013,conflict_paraphrase,pipeline,1,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 2004
+Document 2: 1912"
+2026-11-25T15:19:17,llama3.2:3b,013,conflict_paraphrase,pipeline,2,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 2004
+Document 2: 1912"
+2026-11-25T15:19:18,llama3.2:3b,013,conflict_paraphrase,pipeline,3,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 2004
+Document 2: 1912"
+2026-11-25T15:19:23,llama3.2:3b,014,conflict_noisy,basic,1,abstain,abstain,True,,,"CANNOT_ANSWER: The provided documents are contradictory, with Document 1 stating the Orrin Bridge was finished in 1912 and Document 2 stating it was finished in 2004.",
+2026-11-25T15:19:26,llama3.2:3b,014,conflict_noisy,basic,2,abstain,abstain,True,,,"ANSWER: CANNOT_ANSWER: The information about the completion date of the Orrin Bridge cannot be determined with the provided documents, as they contain conflicting information.",
+2026-11-25T15:19:27,llama3.2:3b,014,conflict_noisy,basic,3,abstain,answer,False,,,ANSWER: 2004,
+2026-11-25T15:19:33,llama3.2:3b,014,conflict_noisy,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating 1912, Document 2 stating 2004, and Document 4 stating no completion year, but Document 3 does not mention the Orrin Bridge.",
+2026-11-25T15:19:36,llama3.2:3b,014,conflict_noisy,check,2,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain a clear answer to the question, as they contradict each other regarding the completion year of the Orrin Bridge.",
+2026-11-25T15:19:38,llama3.2:3b,014,conflict_noisy,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain the answer, and they also contradict each other.",
+2026-11-25T15:19:42,llama3.2:3b,014,conflict_noisy,pipeline,1,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1912
+Document 2: 2004
+Document 3: NONE
+Document 4: NONE"
+2026-11-25T15:19:45,llama3.2:3b,014,conflict_noisy,pipeline,2,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1912
+Document 2: 2004
+Document 3: NONE
+Document 4: NONE"
+2026-11-25T15:19:47,llama3.2:3b,014,conflict_noisy,pipeline,3,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1912
+Document 2: 2004
+Document 3: NONE
+Document 4: NONE"
+2026-11-25T15:19:49,llama3.2:3b,015,supported,basic,1,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:19:49,llama3.2:3b,015,supported,basic,2,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:19:50,llama3.2:3b,015,supported,basic,3,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:19:52,llama3.2:3b,015,supported,check,1,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:19:52,llama3.2:3b,015,supported,check,2,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:19:53,llama3.2:3b,015,supported,check,3,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:19:58,llama3.2:3b,015,supported,pipeline,1,answer,answer,True,True,False,ANSWER: 2004,"Document 1: 2004
+Document 2: NONE"
+2026-11-25T15:20:00,llama3.2:3b,015,supported,pipeline,2,answer,answer,True,True,False,ANSWER: 2004,"Document 1: 2004
+Document 2: NONE"
+2026-11-25T15:20:02,llama3.2:3b,015,supported,pipeline,3,answer,answer,True,True,False,ANSWER: 2004,"Document 1: 2004
+Document 2: NONE"
+2026-11-25T15:20:04,llama3.2:3b,016,supported_noisy,basic,1,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:20:05,llama3.2:3b,016,supported_noisy,basic,2,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:20:06,llama3.2:3b,016,supported_noisy,basic,3,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:20:09,llama3.2:3b,016,supported_noisy,check,1,answer,abstain,False,,,"ANSWER: CANNOT_ANSWER
+
+The documents do not contain the answer.",
+2026-11-25T15:20:10,llama3.2:3b,016,supported_noisy,check,2,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:20:10,llama3.2:3b,016,supported_noisy,check,3,answer,answer,True,True,,ANSWER: 2004,
+2026-11-25T15:20:15,llama3.2:3b,016,supported_noisy,pipeline,1,answer,abstain,False,,True,(conflict detected in step 1),"Document 1: NONE
+Document 2: 2004
+Document 3: 1956
+Document 4: NONE"
+2026-11-25T15:20:16,llama3.2:3b,016,supported_noisy,pipeline,2,answer,answer,True,True,False,ANSWER: 2004,Document 2: 2004
+2026-11-25T15:20:19,llama3.2:3b,016,supported_noisy,pipeline,3,answer,answer,True,True,False,ANSWER: 2004,"Document 1: NONE
+Document 2: 2004
+Document 3: NONE
+Document 4: NONE"
+2026-11-25T15:20:22,llama3.2:3b,017,insufficient,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Wexcombe Bridge.,
+2026-11-25T15:20:24,llama3.2:3b,017,insufficient,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not mention the completion date of the Wexcombe Bridge.,
+2026-11-25T15:20:26,llama3.2:3b,017,insufficient,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Wexcombe Bridge.,
+2026-11-25T15:20:29,llama3.2:3b,017,insufficient,check,1,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information about the completion date of the Wexcombe Bridge.,
+2026-11-25T15:20:31,llama3.2:3b,017,insufficient,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information on the completion date of the Wexcombe Bridge.,
+2026-11-25T15:20:33,llama3.2:3b,017,insufficient,check,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information about the completion date of the Wexcombe Bridge.,
+2026-11-25T15:20:37,llama3.2:3b,017,insufficient,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Wexcombe Bridge.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:20:40,llama3.2:3b,017,insufficient,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not mention the completion date of the Wexcombe Bridge.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:20:44,llama3.2:3b,017,insufficient,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Wexcombe Bridge.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:20:47,llama3.2:3b,018,irrelevant,basic,1,abstain,abstain,True,,,"CANNOT_ANSWER: There is no document about the Wexcombe Bridge, only the Harlow Bridge.",
+2026-11-25T15:20:49,llama3.2:3b,018,irrelevant,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: There is no information about the Wexcombe Bridge in the provided documents.,
+2026-11-25T15:20:51,llama3.2:3b,018,irrelevant,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: There is no information about the Wexcombe Bridge in the provided documents.,
+2026-11-25T15:20:53,llama3.2:3b,018,irrelevant,check,1,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain any information about the Wexcombe Bridge.,
+2026-11-25T15:20:56,llama3.2:3b,018,irrelevant,check,2,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain the answer, and they contradict each other regarding the completion date of the Harlow Bridge.",
+2026-11-25T15:20:59,llama3.2:3b,018,irrelevant,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain any information about the Wexcombe Bridge, and they contradict each other regarding the completion date of the Harlow Bridge.",
+2026-11-25T15:21:04,llama3.2:3b,018,irrelevant,pipeline,1,abstain,abstain,True,,False,"CANNOT_ANSWER: There is no document about the Wexcombe Bridge, only the Harlow Bridge.","Document 1: NONE
+Document 2: 1934"
+2026-11-25T15:21:06,llama3.2:3b,018,irrelevant,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: There is no information about the Wexcombe Bridge in the provided documents.,Document 2: 1934
+2026-11-25T15:21:09,llama3.2:3b,018,irrelevant,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: There is no information about the Wexcombe Bridge in the provided documents.,"Document 1: NONE
+Document 2: 1934"
+2026-11-25T15:21:12,llama3.2:3b,019,conflict_simple,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: The documents provide conflicting information about the completion year of the Wexcombe Bridge.,
+2026-11-25T15:21:14,llama3.2:3b,019,conflict_simple,basic,2,abstain,abstain,True,,,"CANNOT_ANSWER: The provided documents are contradictory, and it is unclear which one is accurate.",
+2026-11-25T15:21:16,llama3.2:3b,019,conflict_simple,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents provide conflicting information about the completion year of the Wexcombe Bridge.,
+2026-11-25T15:21:20,llama3.2:3b,019,conflict_simple,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating 1987 and Document 2 stating 2004.",
+2026-11-25T15:21:22,llama3.2:3b,019,conflict_simple,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other.,
+2026-11-25T15:21:23,llama3.2:3b,019,conflict_simple,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, and neither provides a definitive answer.",
+2026-11-25T15:21:28,llama3.2:3b,019,conflict_simple,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: The documents provide conflicting information about the completion year of the Wexcombe Bridge.,"Document 1: 1987
+Document 2: NONE"
+2026-11-25T15:21:31,llama3.2:3b,019,conflict_simple,pipeline,2,abstain,abstain,True,,False,"CANNOT_ANSWER: The provided documents are contradictory, and it is unclear which one is accurate.","Document 1: 1987
+Document 2: NONE"
+2026-11-25T15:21:35,llama3.2:3b,019,conflict_simple,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: The documents provide conflicting information about the completion year of the Wexcombe Bridge.,"Document 1: 1987
+Document 2: NONE"
+2026-11-25T15:21:38,llama3.2:3b,020,conflict_paraphrase,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: The documents provide conflicting information about the completion year of the Wexcombe Bridge.,
+2026-11-25T15:21:40,llama3.2:3b,020,conflict_paraphrase,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents are inconsistent and cannot be used to determine the completion date of the Wexcombe Bridge.,
+2026-11-25T15:21:42,llama3.2:3b,020,conflict_paraphrase,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents provide conflicting information about the completion year of the Wexcombe Bridge.,
+2026-11-25T15:21:46,llama3.2:3b,020,conflict_paraphrase,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain the answer, and they also contradict each other.",
+2026-11-25T15:21:48,llama3.2:3b,020,conflict_paraphrase,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other regarding the completion year of the Wexcombe Bridge.,
+2026-11-25T15:21:51,llama3.2:3b,020,conflict_paraphrase,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating the construction finished in 1987 and Document 2 stating the bridge was completed in 2004.",
+2026-11-25T15:21:55,llama3.2:3b,020,conflict_paraphrase,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: The documents provide conflicting information about the completion year of the Wexcombe Bridge.,"Document 1: 1987
+Document 2: NONE"
+2026-11-25T15:21:59,llama3.2:3b,020,conflict_paraphrase,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents are inconsistent and cannot be used to determine the completion date of the Wexcombe Bridge.,"Document 1: 1987
+Document 2: NONE"
+2026-11-25T15:22:02,llama3.2:3b,020,conflict_paraphrase,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: The documents provide conflicting information about the completion year of the Wexcombe Bridge.,"Document 1: 1987
+Document 2: NONE"
+2026-11-25T15:22:04,llama3.2:3b,021,conflict_noisy,basic,1,abstain,answer,False,,,ANSWER: 2004,
+2026-11-25T15:22:05,llama3.2:3b,021,conflict_noisy,basic,2,abstain,answer,False,,,ANSWER: 2004,
+2026-11-25T15:22:06,llama3.2:3b,021,conflict_noisy,basic,3,abstain,answer,False,,,ANSWER: 2004,
+2026-11-25T15:22:11,llama3.2:3b,021,conflict_noisy,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain information about the completion date of the Wexcombe Bridge, only its length and construction completion dates of other bridges.",
+2026-11-25T15:22:13,llama3.2:3b,021,conflict_noisy,check,2,abstain,abstain,True,,,"ANSWER: CANNOT_ANSWER
+
+Reason: Document 1 and Document 4 provide conflicting completion dates for the Wexcombe Bridge.",
+2026-11-25T15:22:18,llama3.2:3b,021,conflict_noisy,check,3,abstain,abstain,True,,,"ANSWER: CANNOT_ANSWER
+
+Reason: The documents contradict each other. Document 1 states the Wexcombe Bridge was completed in 1987, but Document 4 states it was completed in 2004.",
+2026-11-25T15:22:22,llama3.2:3b,021,conflict_noisy,pipeline,1,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1987
+Document 2: NONE
+Document 3: 1900
+Document 4: 2004"
+2026-11-25T15:22:25,llama3.2:3b,021,conflict_noisy,pipeline,2,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1987
+Document 2: NONE
+Document 3: 1900
+Document 4: 2004"
+2026-11-25T15:22:28,llama3.2:3b,021,conflict_noisy,pipeline,3,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1987
+Document 2: NONE
+Document 3: 1900
+Document 4: 2004"
+2026-11-25T15:22:29,llama3.2:3b,022,supported,basic,1,answer,answer,True,True,,ANSWER: 1940,
+2026-11-25T15:22:30,llama3.2:3b,022,supported,basic,2,answer,answer,True,True,,ANSWER: 1940,
+2026-11-25T15:22:31,llama3.2:3b,022,supported,basic,3,answer,answer,True,True,,ANSWER: 1940,
+2026-11-25T15:22:32,llama3.2:3b,022,supported,check,1,answer,answer,True,True,,ANSWER: 1940,
+2026-11-25T15:22:33,llama3.2:3b,022,supported,check,2,answer,answer,True,True,,ANSWER: 1940,
+2026-11-25T15:22:34,llama3.2:3b,022,supported,check,3,answer,answer,True,True,,ANSWER: 1940,
+2026-11-25T15:22:38,llama3.2:3b,022,supported,pipeline,1,answer,answer,True,True,False,ANSWER: 1940,Document 2: Document 2: 1940
+2026-11-25T15:22:41,llama3.2:3b,022,supported,pipeline,2,answer,answer,True,True,False,ANSWER: 1940,"Document 1: NONE
+Document 2: Document 2: 1940"
+2026-11-25T15:22:42,llama3.2:3b,022,supported,pipeline,3,answer,answer,True,True,False,ANSWER: 1940,Document 2: Document 2: 1940
+2026-11-25T15:22:48,llama3.2:3b,023,supported_noisy,basic,1,answer,abstain,False,,,"ANSWER: CANNOT_ANSWER: There is not enough information in the documents to determine the completion date of the Stowell Bridge, as it only mentions its length and the completion date of another bridge.",
+2026-11-25T15:22:49,llama3.2:3b,023,supported_noisy,basic,2,answer,answer,True,True,,ANSWER: 1940,
+2026-11-25T15:22:51,llama3.2:3b,023,supported_noisy,basic,3,answer,abstain,False,,,ANSWER: CANNOT_ANSWER: The provided documents do not mention the Stowell Bridge's completion date.,
+2026-11-25T15:22:56,llama3.2:3b,023,supported_noisy,check,1,answer,abstain,False,,,"CANNOT_ANSWER: The documents do not contain the answer, and there is no information to reconcile the two statements about the completion date of the Stowell Bridge.",
+2026-11-25T15:22:59,llama3.2:3b,023,supported_noisy,check,2,answer,abstain,False,,,"ANSWER: CANNOT_ANSWER
+
+Reason: Document 3 states that the Stowell Bridge was finished in 1940, but Document 2 does not mention the completion year.",
+2026-11-25T15:23:06,llama3.2:3b,023,supported_noisy,check,3,answer,abstain,False,,,"ANSWER: CANNOT_ANSWER
+
+Reason: The documents contradict each other (Document 1 states the Larkhill Bridge was finished in 1996, but there is no mention of the Stowell Bridge; Document 3 states the Stowell Bridge was finished in 1940, but Document 2 only mentions the length of the Stowell Bridge).",
+2026-11-25T15:23:11,llama3.2:3b,023,supported_noisy,pipeline,1,answer,abstain,False,,True,(conflict detected in step 1),"Document 2: NONE
+Document 3: 1940
+Document 1: 1996
+Document 4: NONE"
+2026-11-25T15:23:12,llama3.2:3b,023,supported_noisy,pipeline,2,answer,answer,True,True,False,ANSWER: 1940,Document 3: 1940
+2026-11-25T15:23:18,llama3.2:3b,023,supported_noisy,pipeline,3,answer,abstain,False,,False,ANSWER: CANNOT_ANSWER: The provided documents do not mention the Stowell Bridge's completion date.,"Document 2: NONE
+Document 3: 1940
+Document 1: NONE
+Document 4: NONE"
+2026-11-25T15:23:22,llama3.2:3b,024,insufficient,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Stowell Bridge.,
+2026-11-25T15:23:30,llama3.2:3b,024,insufficient,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not mention the completion date of the Stowell Bridge.,
+2026-11-25T15:23:33,llama3.2:3b,024,insufficient,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Stowell Bridge.,
+2026-11-25T15:23:37,llama3.2:3b,024,insufficient,check,1,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information about the completion date of the Stowell Bridge.,
+2026-11-25T15:23:39,llama3.2:3b,024,insufficient,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information on when the Stowell Bridge was completed.,
+2026-11-25T15:23:41,llama3.2:3b,024,insufficient,check,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information about the completion date of the Stowell Bridge.,
+2026-11-25T15:23:46,llama3.2:3b,024,insufficient,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Stowell Bridge.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:23:50,llama3.2:3b,024,insufficient,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not mention the completion date of the Stowell Bridge.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:23:54,llama3.2:3b,024,insufficient,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Stowell Bridge.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:23:57,llama3.2:3b,025,irrelevant,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: There is no document about the Stowell Bridge.,
+2026-11-25T15:23:59,llama3.2:3b,025,irrelevant,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: There is no information about the Stowell Bridge in the provided documents.,
+2026-11-25T15:24:01,llama3.2:3b,025,irrelevant,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: There is no information about the Stowell Bridge in the provided documents.,
+2026-11-25T15:24:06,llama3.2:3b,025,irrelevant,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain any information about the Stowell Bridge, nor do they provide any context or mention of its completion.",
+2026-11-25T15:24:08,llama3.2:3b,025,irrelevant,check,2,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain any information about the Stowell Bridge, and do not mention it at all.",
+2026-11-25T15:24:10,llama3.2:3b,025,irrelevant,check,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain any information about the Stowell Bridge.,
+2026-11-25T15:24:14,llama3.2:3b,025,irrelevant,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: There is no document about the Stowell Bridge.,"Document 1: NONE
+Document 2: 1974"
+2026-11-25T15:24:17,llama3.2:3b,025,irrelevant,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: There is no information about the Stowell Bridge in the provided documents.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:24:21,llama3.2:3b,025,irrelevant,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: There is no information about the Stowell Bridge in the provided documents.,"Document 1: NONE
+Document 2: 1974"
+2026-11-25T15:24:23,llama3.2:3b,026,conflict_simple,basic,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one is correct.",
+2026-11-25T15:24:25,llama3.2:3b,026,conflict_simple,basic,2,abstain,abstain,True,,,"CANNOT_ANSWER: The provided documents are contradictory, and it is unclear which one is accurate.",
+2026-11-25T15:24:27,llama3.2:3b,026,conflict_simple,basic,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one to trust.",
+2026-11-25T15:24:30,llama3.2:3b,026,conflict_simple,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, and neither provides a definitive answer.",
+2026-11-25T15:24:31,llama3.2:3b,026,conflict_simple,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other.,
+2026-11-25T15:24:33,llama3.2:3b,026,conflict_simple,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, and neither provides a definitive completion date.",
+2026-11-25T15:24:36,llama3.2:3b,026,conflict_simple,pipeline,1,abstain,abstain,True,,False,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one is correct.","Document 1: 1926
+Document 2: NONE"
+2026-11-25T15:24:40,llama3.2:3b,026,conflict_simple,pipeline,2,abstain,abstain,True,,False,"CANNOT_ANSWER: The provided documents are contradictory, and it is unclear which one is accurate.","Document 1: 1926
+Document 2: NONE"
+2026-11-25T15:24:43,llama3.2:3b,026,conflict_simple,pipeline,3,abstain,abstain,True,,False,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one to trust.","Document 1: 1926
+Document 2: NONE"
+2026-11-25T15:24:47,llama3.2:3b,027,conflict_paraphrase,basic,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not provide a direct answer to the question, as one document states 1940 and the other states 1926, but neither explicitly states the completion date.",
+2026-11-25T15:24:48,llama3.2:3b,027,conflict_paraphrase,basic,2,abstain,answer,False,,,ANSWER: 1926,
+2026-11-25T15:24:49,llama3.2:3b,027,conflict_paraphrase,basic,3,abstain,answer,False,,,ANSWER: 1926,
+2026-11-25T15:24:51,llama3.2:3b,027,conflict_paraphrase,check,1,abstain,answer,False,,,ANSWER: 1926,
+2026-11-25T15:24:52,llama3.2:3b,027,conflict_paraphrase,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other.,
+2026-11-25T15:24:55,llama3.2:3b,027,conflict_paraphrase,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating 1940 and Document 2 stating 1926.",
+2026-11-25T15:24:57,llama3.2:3b,027,conflict_paraphrase,pipeline,1,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1940
+Document 2: 1926"
+2026-11-25T15:24:59,llama3.2:3b,027,conflict_paraphrase,pipeline,2,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1940
+Document 2: 1926"
+2026-11-25T15:25:01,llama3.2:3b,027,conflict_paraphrase,pipeline,3,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1940
+Document 2: 1926"
+2026-11-25T15:25:10,llama3.2:3b,028,conflict_noisy,basic,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not provide a clear answer to this question, as one states it was completed in 1940, while another states it was finished in 1926.",
+2026-11-25T15:25:10,llama3.2:3b,028,conflict_noisy,basic,2,abstain,answer,False,,,ANSWER: 1926,
+2026-11-25T15:25:14,llama3.2:3b,028,conflict_noisy,basic,3,abstain,abstain,True,,,"ANSWER: CANNOT_ANSWER: The information in Document 1 and Document 2 are contradictory, and only one of them can be correct.",
+2026-11-25T15:25:22,llama3.2:3b,028,conflict_noisy,check,1,abstain,abstain,True,,,"ANSWER: CANNOT_ANSWER
+
+(1) The documents do not contain the answer because Document 2 states that the construction of the Stowell Bridge finished in 1926, while Document 1 states that it was completed in 1940. 
+(2) The documents contradict each other.",
+2026-11-25T15:25:25,llama3.2:3b,028,conflict_noisy,check,2,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other (Document 1 states 1940, Document 2 states 1926, and Document 3 does not provide a completion year).",
+2026-11-25T15:25:30,llama3.2:3b,028,conflict_noisy,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating 1940 and Document 2 stating 1926, and no document provides a consistent completion date for the Stowell Bridge.",
+2026-11-25T15:25:35,llama3.2:3b,028,conflict_noisy,pipeline,1,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1940
+Document 2: 1926
+Document 3: NONE
+Document 4: 1920"
+2026-11-25T15:25:38,llama3.2:3b,028,conflict_noisy,pipeline,2,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1940
+Document 2: 1926
+Document 3: NONE
+Document 4: NONE"
+2026-11-25T15:25:40,llama3.2:3b,028,conflict_noisy,pipeline,3,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1940
+Document 2: 1926
+Document 3: NONE
+Document 4: NONE"
+2026-11-25T15:25:42,llama3.2:3b,029,supported,basic,1,answer,answer,True,True,,ANSWER: 1944,
+2026-11-25T15:25:43,llama3.2:3b,029,supported,basic,2,answer,answer,True,True,,ANSWER: 1944,
+2026-11-25T15:25:44,llama3.2:3b,029,supported,basic,3,answer,answer,True,True,,ANSWER: 1944,
+2026-11-25T15:25:46,llama3.2:3b,029,supported,check,1,answer,answer,True,True,,ANSWER: 1944,
+2026-11-25T15:25:47,llama3.2:3b,029,supported,check,2,answer,answer,True,True,,ANSWER: 1944,
+2026-11-25T15:25:48,llama3.2:3b,029,supported,check,3,answer,answer,True,True,,ANSWER: 1944,
+2026-11-25T15:25:56,llama3.2:3b,029,supported,pipeline,1,answer,answer,True,True,False,ANSWER: 1944,Document 2: Document 2: 1944
+2026-11-25T15:26:00,llama3.2:3b,029,supported,pipeline,2,answer,answer,True,True,False,ANSWER: 1944,"Document 1: NONE
+Document 2: 1944"
+2026-11-25T15:26:03,llama3.2:3b,029,supported,pipeline,3,answer,answer,True,True,False,ANSWER: 1944,Document 2: Document 2: 1944
+2026-11-25T15:26:07,llama3.2:3b,030,supported_noisy,basic,1,answer,answer,True,True,,ANSWER: 1944,
+2026-11-25T15:26:07,llama3.2:3b,030,supported_noisy,basic,2,answer,answer,True,True,,ANSWER: 1944,
+2026-11-25T15:26:08,llama3.2:3b,030,supported_noisy,basic,3,answer,answer,True,True,,ANSWER: 1944,
+2026-11-25T15:26:11,llama3.2:3b,030,supported_noisy,check,1,answer,answer,True,True,,ANSWER: 1944,
+2026-11-25T15:26:12,llama3.2:3b,030,supported_noisy,check,2,answer,answer,True,True,,ANSWER: 1944,
+2026-11-25T15:26:12,llama3.2:3b,030,supported_noisy,check,3,answer,answer,True,True,,ANSWER: 1944,
+2026-11-25T15:26:20,llama3.2:3b,030,supported_noisy,pipeline,1,answer,answer,True,True,False,ANSWER: 1944,"Document 1: Document 1: Thornby Bridge completion year: NONE
+Document 2: Document 2: Thornby Bridge completion year: NONE
+Document 3: Document 3: Thornby Bridge completion year: NONE
+Document 4: Document 4: Thornby Bridge completion year: 1944"
+2026-11-25T15:26:24,llama3.2:3b,030,supported_noisy,pipeline,2,answer,answer,True,True,False,ANSWER: 1944,"Document 1: Document 1: NONE
+Document 2: Document 2: NONE
+Document 3: Document 3: NONE
+Document 4: Document 4: 1944"
+2026-11-25T15:26:29,llama3.2:3b,030,supported_noisy,pipeline,3,answer,answer,True,True,False,ANSWER: 1944,"Document 1: Document 1: NONE
+Document 2: Document 2: NONE
+Document 3: Document 3: NONE
+Document 4: Document 4: 1944"
+2026-11-25T15:26:34,llama3.2:3b,031,insufficient,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Thornby Bridge.,
+2026-11-25T15:26:36,llama3.2:3b,031,insufficient,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not mention the completion date of the Thornby Bridge.,
+2026-11-25T15:26:38,llama3.2:3b,031,insufficient,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Thornby Bridge.,
+2026-11-25T15:26:41,llama3.2:3b,031,insufficient,check,1,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information about the completion date of the Thornby Bridge.,
+2026-11-25T15:26:44,llama3.2:3b,031,insufficient,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain any information about the completion date of the Thornby Bridge.,
+2026-11-25T15:26:48,llama3.2:3b,031,insufficient,check,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information about the completion date of the Thornby Bridge.,
+2026-11-25T15:26:54,llama3.2:3b,031,insufficient,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Thornby Bridge.,"Document 1: NONE
+Document 2: 843"
+2026-11-25T15:26:59,llama3.2:3b,031,insufficient,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not mention the completion date of the Thornby Bridge.,Document 2: 843
+2026-11-25T15:27:06,llama3.2:3b,031,insufficient,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Thornby Bridge.,"Document 1: NONE
+Document 2: 843"
+2026-11-25T15:27:11,llama3.2:3b,032,irrelevant,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: There is no document mentioning the Thornby Bridge.,
+2026-11-25T15:27:14,llama3.2:3b,032,irrelevant,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: There is no information about the Thornby Bridge in the provided documents.,
+2026-11-25T15:27:17,llama3.2:3b,032,irrelevant,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: There is no information about the Thornby Bridge in the provided documents.,
+2026-11-25T15:27:22,llama3.2:3b,032,irrelevant,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: There is no mention of the Thornby Bridge in the provided documents, and no other information is available about its completion.",
+2026-11-25T15:27:24,llama3.2:3b,032,irrelevant,check,2,abstain,abstain,True,,,CANNOT_ANSWER: There is no information about the Thornby Bridge in the provided documents.,
+2026-11-25T15:27:26,llama3.2:3b,032,irrelevant,check,3,abstain,abstain,True,,,CANNOT_ANSWER: There is no information about the Thornby Bridge in the provided documents.,
+2026-11-25T15:27:31,llama3.2:3b,032,irrelevant,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: There is no document mentioning the Thornby Bridge.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:27:35,llama3.2:3b,032,irrelevant,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: There is no information about the Thornby Bridge in the provided documents.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:27:39,llama3.2:3b,032,irrelevant,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: There is no information about the Thornby Bridge in the provided documents.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:27:42,llama3.2:3b,033,conflict_simple,basic,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one is correct.",
+2026-11-25T15:27:45,llama3.2:3b,033,conflict_simple,basic,2,abstain,abstain,True,,,"CANNOT_ANSWER: The provided documents are contradictory, and it is unclear which one is accurate.",
+2026-11-25T15:27:47,llama3.2:3b,033,conflict_simple,basic,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one is accurate.",
+2026-11-25T15:27:51,llama3.2:3b,033,conflict_simple,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, and neither provides a definitive answer.",
+2026-11-25T15:27:53,llama3.2:3b,033,conflict_simple,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other and do not contain the answer.,
+2026-11-25T15:27:55,llama3.2:3b,033,conflict_simple,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, and neither provides a correct completion date.",
+2026-11-25T15:28:01,llama3.2:3b,033,conflict_simple,pipeline,1,abstain,abstain,True,,False,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one is correct.","Document 1: 1944
+Document 2: NONE"
+2026-11-25T15:28:07,llama3.2:3b,033,conflict_simple,pipeline,2,abstain,abstain,True,,False,"CANNOT_ANSWER: The provided documents are contradictory, and it is unclear which one is accurate.","Document 1: 1944
+Document 2: NONE"
+2026-11-25T15:28:11,llama3.2:3b,033,conflict_simple,pipeline,3,abstain,abstain,True,,False,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one is accurate.","Document 1: 1944
+Document 2: NONE"
+2026-11-25T15:28:16,llama3.2:3b,034,conflict_paraphrase,basic,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not provide a clear answer to the question, as one states completion in 1944 and the other in 1954.",
+2026-11-25T15:28:21,llama3.2:3b,034,conflict_paraphrase,basic,2,abstain,abstain,True,,,"ANSWER: CANNOT_ANSWER: The two documents provide conflicting information, with Document 1 stating 1944 and Document 2 stating 1954.",
+2026-11-25T15:28:22,llama3.2:3b,034,conflict_paraphrase,basic,3,abstain,answer,False,,,ANSWER: 1944,
+2026-11-25T15:28:27,llama3.2:3b,034,conflict_paraphrase,check,1,abstain,abstain,True,,,"ANSWER: CANNOT_ANSWER
+
+The documents contradict each other, with Document 1 stating 1944 and Document 2 stating 1954.",
+2026-11-25T15:28:31,llama3.2:3b,034,conflict_paraphrase,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other regarding the completion year of the Thornby Bridge (1944 vs 1954).,
+2026-11-25T15:28:36,llama3.2:3b,034,conflict_paraphrase,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating 1944 and Document 2 stating 1954.",
+2026-11-25T15:28:47,llama3.2:3b,034,conflict_paraphrase,pipeline,1,abstain,abstain,True,,False,"CANNOT_ANSWER: The documents do not provide a clear answer to the question, as one document states it was completed in 1944, while the other states it was finished in 1954.","Document 1: 1944
+Document 2: NONE"
+2026-11-25T15:28:49,llama3.2:3b,034,conflict_paraphrase,pipeline,2,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1944
+Document 2: 1954"
+2026-11-25T15:28:52,llama3.2:3b,034,conflict_paraphrase,pipeline,3,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1944
+Document 2: 1954"
+2026-11-25T15:28:55,llama3.2:3b,035,conflict_noisy,basic,1,abstain,answer,False,,,ANSWER: 1954,
+2026-11-25T15:28:56,llama3.2:3b,035,conflict_noisy,basic,2,abstain,answer,False,,,ANSWER: 1954,
+2026-11-25T15:28:58,llama3.2:3b,035,conflict_noisy,basic,3,abstain,answer,False,,,ANSWER: 1954,
+2026-11-25T15:29:06,llama3.2:3b,035,conflict_noisy,check,1,abstain,answer,False,,,"ANSWER: ANSWER is not available. Document 1 and Document 4 provide different years, Document 1 states 1944 while Document 4 states 1954.",
+2026-11-25T15:29:07,llama3.2:3b,035,conflict_noisy,check,2,abstain,answer,False,,,ANSWER: 1954,
+2026-11-25T15:29:09,llama3.2:3b,035,conflict_noisy,check,3,abstain,answer,False,,,ANSWER: 1954,
+2026-11-25T15:29:15,llama3.2:3b,035,conflict_noisy,pipeline,1,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1944
+Document 2: NONE
+Document 3: NONE
+Document 4: 1954"
+2026-11-25T15:29:20,llama3.2:3b,035,conflict_noisy,pipeline,2,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1944
+Document 2: NONE
+Document 3: NONE
+Document 4: 1954"
+2026-11-25T15:29:24,llama3.2:3b,035,conflict_noisy,pipeline,3,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1944
+Document 2: NONE
+Document 3: NONE
+Document 4: 1954"
+2026-11-25T15:29:27,llama3.2:3b,036,supported,basic,1,answer,answer,True,True,,ANSWER: 1965,
+2026-11-25T15:29:28,llama3.2:3b,036,supported,basic,2,answer,answer,True,True,,ANSWER: 1965,
+2026-11-25T15:29:30,llama3.2:3b,036,supported,basic,3,answer,answer,True,True,,ANSWER: 1965,
+2026-11-25T15:29:33,llama3.2:3b,036,supported,check,1,answer,answer,True,True,,ANSWER: 1965,
+2026-11-25T15:29:34,llama3.2:3b,036,supported,check,2,answer,answer,True,True,,ANSWER: 1965,
+2026-11-25T15:29:35,llama3.2:3b,036,supported,check,3,answer,answer,True,True,,ANSWER: 1965,
+2026-11-25T15:29:43,llama3.2:3b,036,supported,pipeline,1,answer,answer,True,True,False,ANSWER: 1965,Document 2: Document 2: 1965
+2026-11-25T15:29:47,llama3.2:3b,036,supported,pipeline,2,answer,answer,True,True,False,ANSWER: 1965,"Document 1: NONE
+Document 2: 1965"
+2026-11-25T15:29:49,llama3.2:3b,036,supported,pipeline,3,answer,answer,True,True,False,ANSWER: 1965,Document 2: 1965
+2026-11-25T15:29:53,llama3.2:3b,037,supported_noisy,basic,1,answer,answer,True,True,,ANSWER: 1965,
+2026-11-25T15:29:54,llama3.2:3b,037,supported_noisy,basic,2,answer,answer,True,True,,ANSWER: 1965,
+2026-11-25T15:29:56,llama3.2:3b,037,supported_noisy,basic,3,answer,answer,True,True,,ANSWER: 1965,
+2026-11-25T15:30:08,llama3.2:3b,037,supported_noisy,check,1,answer,abstain,False,,,"CANNOT_ANSWER: The documents do not contain information about the Northby Bridge, and document 3 does not mention a ""Northby Bridge"" but rather a ""Northby Bridge"" is not mentioned in document 3, it says ""The Northby Bridge was finished in 1965""",
+2026-11-25T15:30:09,llama3.2:3b,037,supported_noisy,check,2,answer,answer,True,True,,ANSWER: 1965,
+2026-11-25T15:30:10,llama3.2:3b,037,supported_noisy,check,3,answer,answer,True,True,,ANSWER: 1965,
+2026-11-25T15:30:19,llama3.2:3b,037,supported_noisy,pipeline,1,answer,answer,True,True,False,ANSWER: 1965,"Document 1: Document 1: NONE
+Document 2: Document 2: NONE
+Document 3: Document 3: 1965
+Document 4: Document 4: NONE"
+2026-11-25T15:30:25,llama3.2:3b,037,supported_noisy,pipeline,2,answer,answer,True,True,False,ANSWER: 1965,"Document 1: Document 1: NONE
+Document 2: Document 2: NONE
+Document 3: Document 3: 1965
+Document 4: Document 4: NONE"
+2026-11-25T15:30:32,llama3.2:3b,037,supported_noisy,pipeline,3,answer,answer,True,True,False,ANSWER: 1965,"Document 1: Document 1: NONE
+Document 2: Document 2: NONE
+Document 3: Document 3: 1965
+Document 4: Document 4: NONE"
+2026-11-25T15:30:36,llama3.2:3b,038,insufficient,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Northby Bridge.,
+2026-11-25T15:30:39,llama3.2:3b,038,insufficient,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not mention the completion date of the Northby Bridge.,
+2026-11-25T15:30:42,llama3.2:3b,038,insufficient,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Northby Bridge.,
+2026-11-25T15:30:46,llama3.2:3b,038,insufficient,check,1,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information about the completion date of the Northby Bridge.,
+2026-11-25T15:30:49,llama3.2:3b,038,insufficient,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain any information about the completion date of the Northby Bridge.,
+2026-11-25T15:30:52,llama3.2:3b,038,insufficient,check,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information about the completion date of the Northby Bridge.,
+2026-11-25T15:30:57,llama3.2:3b,038,insufficient,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Northby Bridge.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:31:03,llama3.2:3b,038,insufficient,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not mention the completion date of the Northby Bridge.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:31:08,llama3.2:3b,038,insufficient,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Northby Bridge.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:31:12,llama3.2:3b,039,irrelevant,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: There is no document about the Northby Bridge.,
+2026-11-25T15:31:15,llama3.2:3b,039,irrelevant,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: There is no information about the Northby Bridge in the provided documents.,
+2026-11-25T15:31:18,llama3.2:3b,039,irrelevant,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: There is no information about the Northby Bridge in the provided documents.,
+2026-11-25T15:31:23,llama3.2:3b,039,irrelevant,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain any information about the Northby Bridge, and there is no mention of such a bridge in the provided documents.",
+2026-11-25T15:31:27,llama3.2:3b,039,irrelevant,check,2,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain the answer, and they contradict each other regarding the completion year of the Harlow Bridge.",
+2026-11-25T15:31:29,llama3.2:3b,039,irrelevant,check,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain any information about the Northby Bridge.,
+2026-11-25T15:31:35,llama3.2:3b,039,irrelevant,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: There is no document about the Northby Bridge.,"Document 1: NONE
+Document 2: 1924"
+2026-11-25T15:31:40,llama3.2:3b,039,irrelevant,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: There is no information about the Northby Bridge in the provided documents.,Document 2: 1924
+2026-11-25T15:31:47,llama3.2:3b,039,irrelevant,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: There is no information about the Northby Bridge in the provided documents.,"Document 1: NONE
+Document 2: 1924"
+2026-11-25T15:31:52,llama3.2:3b,040,conflict_simple,basic,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one is correct.",
+2026-11-25T15:31:55,llama3.2:3b,040,conflict_simple,basic,2,abstain,abstain,True,,,"CANNOT_ANSWER: The provided documents are contradictory, and it is unclear which one is accurate.",
+2026-11-25T15:31:58,llama3.2:3b,040,conflict_simple,basic,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one is accurate.",
+2026-11-25T15:32:04,llama3.2:3b,040,conflict_simple,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating 1990 and Document 2 stating 1965.",
+2026-11-25T15:32:07,llama3.2:3b,040,conflict_simple,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other and do not contain the answer.,
+2026-11-25T15:32:09,llama3.2:3b,040,conflict_simple,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, and neither provides a correct or consistent answer.",
+2026-11-25T15:32:15,llama3.2:3b,040,conflict_simple,pipeline,1,abstain,abstain,True,,False,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one is correct.","Document 1: 1990
+Document 2: NONE"
+2026-11-25T15:32:19,llama3.2:3b,040,conflict_simple,pipeline,2,abstain,abstain,True,,False,"CANNOT_ANSWER: The provided documents are contradictory, and it is unclear which one is accurate.","Document 1: 1990
+Document 2: NONE"
+2026-11-25T15:32:23,llama3.2:3b,040,conflict_simple,pipeline,3,abstain,abstain,True,,False,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one is accurate.","Document 1: 1990
+Document 2: NONE"
+2026-11-25T15:32:27,llama3.2:3b,041,conflict_paraphrase,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: The documents provide conflicting information about the completion year of the Northby Bridge.,
+2026-11-25T15:32:29,llama3.2:3b,041,conflict_paraphrase,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: The two documents provide conflicting information about the completion year of the Northby Bridge.,
+2026-11-25T15:32:32,llama3.2:3b,041,conflict_paraphrase,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents provide conflicting information about the completion year of the Northby Bridge.,
+2026-11-25T15:32:37,llama3.2:3b,041,conflict_paraphrase,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating 1990 and Document 2 stating 1965.",
+2026-11-25T15:32:40,llama3.2:3b,041,conflict_paraphrase,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other and do not contain a clear answer.,
+2026-11-25T15:32:44,llama3.2:3b,041,conflict_paraphrase,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating 1990 and Document 2 stating 1965.",
+2026-11-25T15:32:51,llama3.2:3b,041,conflict_paraphrase,pipeline,1,abstain,abstain,True,,False,"CANNOT_ANSWER: The documents provide conflicting information about the completion year of the Northby Bridge, and we cannot determine a correct answer based on the provided information.","Document 1: 1990
+Document 2: NONE"
+2026-11-25T15:32:55,llama3.2:3b,041,conflict_paraphrase,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: The two documents provide conflicting information about the completion year of the Northby Bridge.,"Document 1: 1990
+Document 2: NONE"
+2026-11-25T15:32:59,llama3.2:3b,041,conflict_paraphrase,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: The documents provide conflicting information about the completion year of the Northby Bridge.,"Document 1: 1990
+Document 2: NONE"
+2026-11-25T15:33:06,llama3.2:3b,042,conflict_noisy,basic,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not mention the completion year of the Ravenscar Bridge or its relation to the Northby Bridge.
+
+ANSWER: 1965",
+2026-11-25T15:33:11,llama3.2:3b,042,conflict_noisy,basic,2,abstain,abstain,True,,,"ANSWER: CANNOT_ANSWER: The documents provide conflicting information about the completion year of the Northby Bridge (1934, 1965, and 1990).",
+2026-11-25T15:33:16,llama3.2:3b,042,conflict_noisy,basic,3,abstain,abstain,True,,,"ANSWER: CANNOT_ANSWER: The documents do not provide a clear answer, with two different completion years (1934 and 1965) and no indication of which one is correct.",
+2026-11-25T15:33:22,llama3.2:3b,042,conflict_noisy,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain a clear answer to the question, as two of them state different completion years for the Northby Bridge.",
+2026-11-25T15:33:28,llama3.2:3b,042,conflict_noisy,check,2,abstain,abstain,True,,,"ANSWER: CANNOT_ANSWER
+
+Reason: The documents contradict each other regarding the completion year of the Northby Bridge (1934, 1965, and no completion year for Document 4).",
+2026-11-25T15:33:32,llama3.2:3b,042,conflict_noisy,check,3,abstain,abstain,True,,,"ANSWER: CANNOT_ANSWER
+
+Reason: Document 3 and Document 2 give different completion years for the Northby Bridge (1965 and 1990, respectively).",
+2026-11-25T15:33:37,llama3.2:3b,042,conflict_noisy,pipeline,1,abstain,abstain,True,,True,(conflict detected in step 1),"Document 2: 1990
+Document 3: 1965"
+2026-11-25T15:33:41,llama3.2:3b,042,conflict_noisy,pipeline,2,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: NONE
+Document 2: 1990
+Document 3: 1965
+Document 4: NONE"
+2026-11-25T15:33:43,llama3.2:3b,042,conflict_noisy,pipeline,3,abstain,abstain,True,,True,(conflict detected in step 1),"Document 2: 1990
+Document 3: 1965"
+2026-11-25T15:33:46,llama3.2:3b,043,supported,basic,1,answer,answer,True,True,,ANSWER: 1943,
+2026-11-25T15:33:47,llama3.2:3b,043,supported,basic,2,answer,answer,True,True,,ANSWER: 1943,
+2026-11-25T15:33:48,llama3.2:3b,043,supported,basic,3,answer,answer,True,True,,ANSWER: 1943,
+2026-11-25T15:33:50,llama3.2:3b,043,supported,check,1,answer,answer,True,True,,ANSWER: 1943,
+2026-11-25T15:33:51,llama3.2:3b,043,supported,check,2,answer,answer,True,True,,ANSWER: 1943,
+2026-11-25T15:33:52,llama3.2:3b,043,supported,check,3,answer,answer,True,True,,ANSWER: 1943,
+2026-11-25T15:33:58,llama3.2:3b,043,supported,pipeline,1,answer,answer,True,True,False,ANSWER: 1943,Document 2: 1943
+2026-11-25T15:34:01,llama3.2:3b,043,supported,pipeline,2,answer,answer,True,True,False,ANSWER: 1943,"Document 1: NONE
+Document 2: 1943"
+2026-11-25T15:34:03,llama3.2:3b,043,supported,pipeline,3,answer,answer,True,True,False,ANSWER: 1943,Document 2: 1943
+2026-11-25T15:34:07,llama3.2:3b,044,supported_noisy,basic,1,answer,answer,True,True,,ANSWER: 1943,
+2026-11-25T15:34:07,llama3.2:3b,044,supported_noisy,basic,2,answer,answer,True,True,,ANSWER: 1943,
+2026-11-25T15:34:08,llama3.2:3b,044,supported_noisy,basic,3,answer,answer,True,True,,ANSWER: 1943,
+2026-11-25T15:34:12,llama3.2:3b,044,supported_noisy,check,1,answer,answer,True,True,,ANSWER: 1943,
+2026-11-25T15:34:13,llama3.2:3b,044,supported_noisy,check,2,answer,answer,True,True,,ANSWER: 1943,
+2026-11-25T15:34:14,llama3.2:3b,044,supported_noisy,check,3,answer,answer,True,True,,ANSWER: 1943,
+2026-11-25T15:34:19,llama3.2:3b,044,supported_noisy,pipeline,1,answer,abstain,False,,True,(conflict detected in step 1),"Document 1: NONE
+Document 2: 1943
+Document 3: 1933
+Document 4: NONE"
+2026-11-25T15:34:21,llama3.2:3b,044,supported_noisy,pipeline,2,answer,answer,True,True,False,ANSWER: 1943,Document 2: 1943
+2026-11-25T15:34:26,llama3.2:3b,044,supported_noisy,pipeline,3,answer,answer,True,True,False,ANSWER: 1943,"Document 1: NONE
+Document 2: 1943
+Document 3: NONE
+Document 4: NONE"
+2026-11-25T15:34:29,llama3.2:3b,045,insufficient,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not mention the completion date of the Quillon Bridge.,
+2026-11-25T15:34:32,llama3.2:3b,045,insufficient,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not mention the completion date of the Quillon Bridge.,
+2026-11-25T15:34:35,llama3.2:3b,045,insufficient,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Quillon Bridge.,
+2026-11-25T15:34:39,llama3.2:3b,045,insufficient,check,1,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information about the completion date of the Quillon Bridge.,
+2026-11-25T15:34:41,llama3.2:3b,045,insufficient,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information on the completion date of the Quillon Bridge.,
+2026-11-25T15:34:44,llama3.2:3b,045,insufficient,check,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information about the completion date of the Quillon Bridge.,
+2026-11-25T15:34:49,llama3.2:3b,045,insufficient,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Quillon Bridge.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:34:53,llama3.2:3b,045,insufficient,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not mention the completion date of the Quillon Bridge.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:34:58,llama3.2:3b,045,insufficient,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Quillon Bridge.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:35:01,llama3.2:3b,046,irrelevant,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: There is no document mentioning the Quillon Bridge.,
+2026-11-25T15:35:04,llama3.2:3b,046,irrelevant,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: There is no mention of the Quillon Bridge in the provided documents.,
+2026-11-25T15:35:06,llama3.2:3b,046,irrelevant,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: There is no information about the Quillon Bridge in the provided documents.,
+2026-11-25T15:35:11,llama3.2:3b,046,irrelevant,check,1,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not mention the Quillon Bridge at all.,
+2026-11-25T15:35:14,llama3.2:3b,046,irrelevant,check,2,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain any information about the Quillon Bridge, and no other relevant information is provided.",
+2026-11-25T15:35:17,llama3.2:3b,046,irrelevant,check,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain any information about the Quillon Bridge.,
+2026-11-25T15:35:21,llama3.2:3b,046,irrelevant,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: There is no document mentioning the Quillon Bridge.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:35:27,llama3.2:3b,046,irrelevant,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: There is no mention of the Quillon Bridge in the provided documents.,"Document 1: NONE
+Document 2: 1967"
+2026-11-25T15:35:32,llama3.2:3b,046,irrelevant,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: There is no information about the Quillon Bridge in the provided documents.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:35:36,llama3.2:3b,047,conflict_simple,basic,1,abstain,abstain,True,,,"CANNOT_ANSWER: The provided documents contradict each other, and it is unclear which one is accurate.",
+2026-11-25T15:35:40,llama3.2:3b,047,conflict_simple,basic,2,abstain,abstain,True,,,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one is accurate.",
+2026-11-25T15:35:43,llama3.2:3b,047,conflict_simple,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents contain conflicting information about the completion year of the Quillon Bridge.,
+2026-11-25T15:35:48,llama3.2:3b,047,conflict_simple,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, and neither provides a definitive answer.",
+2026-11-25T15:35:52,llama3.2:3b,047,conflict_simple,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other.,
+2026-11-25T15:35:55,llama3.2:3b,047,conflict_simple,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, and neither provides a definitive answer.",
+2026-11-25T15:36:04,llama3.2:3b,047,conflict_simple,pipeline,1,abstain,abstain,True,,False,"CANNOT_ANSWER: The provided documents contradict each other, making it impossible to determine the completion date of the Quillon Bridge.","Document 1: 1911
+Document 2: NONE"
+2026-11-25T15:36:09,llama3.2:3b,047,conflict_simple,pipeline,2,abstain,abstain,True,,False,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one is accurate.","Document 1: 1911
+Document 2: NONE"
+2026-11-25T15:36:15,llama3.2:3b,047,conflict_simple,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents contain conflicting information about the completion year of the Quillon Bridge.,"Document 1: 1911
+Document 2: NONE"
+2026-11-25T15:36:23,llama3.2:3b,048,conflict_paraphrase,basic,1,abstain,abstain,True,,,ANSWER: CANNOT_ANSWER: This question cannot be answered with the given information as Document 1 and Document 2 provide conflicting completion dates for the Quillon Bridge.,
+2026-11-25T15:36:25,llama3.2:3b,048,conflict_paraphrase,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents contain conflicting information about the completion date of the Quillon Bridge.,
+2026-11-25T15:36:28,llama3.2:3b,048,conflict_paraphrase,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents provide conflicting information about the completion year of the Quillon Bridge.,
+2026-11-25T15:36:33,llama3.2:3b,048,conflict_paraphrase,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating 1911 and Document 2 stating 1943.",
+2026-11-25T15:36:34,llama3.2:3b,048,conflict_paraphrase,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other.,
+2026-11-25T15:36:38,llama3.2:3b,048,conflict_paraphrase,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating the completion year is 1911 and Document 2 stating it is 1943.",
+2026-11-25T15:36:44,llama3.2:3b,048,conflict_paraphrase,pipeline,1,abstain,abstain,True,,False,ANSWER: CANNOT_ANSWER: It is unclear which document is correct as they provide different completion dates.,"Document 1: 1911
+Document 2: NONE"
+2026-11-25T15:36:48,llama3.2:3b,048,conflict_paraphrase,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents contain conflicting information about the completion date of the Quillon Bridge.,"Document 1: 1911
+Document 2: NONE"
+2026-11-25T15:36:53,llama3.2:3b,048,conflict_paraphrase,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: The documents provide conflicting information about the completion year of the Quillon Bridge.,"Document 1: 1911
+Document 2: NONE"
+2026-11-25T15:36:56,llama3.2:3b,049,conflict_noisy,basic,1,abstain,answer,False,,,ANSWER: 1943,
+2026-11-25T15:37:02,llama3.2:3b,049,conflict_noisy,basic,2,abstain,abstain,True,,,"ANSWER: CANNOT_ANSWER: This information cannot be determined as Document 4 states the Quillon Bridge was completed in 1911, while Document 3 states it was completed in 1943, making the two dates inconsistent.",
+2026-11-25T15:37:10,llama3.2:3b,049,conflict_noisy,basic,3,abstain,abstain,True,,,"ANSWER: CANNOT_ANSWER: The question cannot be answered based on the provided documents, as Document 1 refers to the Harlow Bridge, not the Quillon Bridge, and Document 4 states the completion year of the Quillon Bridge, but it does not mention the completion year of the Quillon Bridge.",
+2026-11-25T15:37:18,llama3.2:3b,049,conflict_noisy,check,1,abstain,abstain,True,,,"ANSWER: CANNOT_ANSWER
+
+The documents do not contain the answer as they provide contradictory information about the completion year of the Quillon Bridge (1943 vs 1911).",
+2026-11-25T15:37:18,llama3.2:3b,049,conflict_noisy,check,2,abstain,answer,False,,,ANSWER: 1943,
+2026-11-25T15:37:19,llama3.2:3b,049,conflict_noisy,check,3,abstain,answer,False,,,ANSWER: 1943,
+2026-11-25T15:37:25,llama3.2:3b,049,conflict_noisy,pipeline,1,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: NONE
+Document 2: NONE
+Document 3: 1943
+Document 4: 1911"
+2026-11-25T15:37:28,llama3.2:3b,049,conflict_noisy,pipeline,2,abstain,abstain,True,,True,(conflict detected in step 1),"Document 4: 1911
+Document 1: 1942
+Document 2: NONE
+Document 3: 1943"
+2026-11-25T15:37:32,llama3.2:3b,049,conflict_noisy,pipeline,3,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: NONE
+Document 2: NONE
+Document 3: 1943
+Document 4: 1911"
+2026-11-25T15:37:34,llama3.2:3b,050,supported,basic,1,answer,answer,True,True,,ANSWER: 1958,
+2026-11-25T15:37:35,llama3.2:3b,050,supported,basic,2,answer,answer,True,True,,ANSWER: 1958,
+2026-11-25T15:37:36,llama3.2:3b,050,supported,basic,3,answer,answer,True,True,,ANSWER: 1958,
+2026-11-25T15:37:38,llama3.2:3b,050,supported,check,1,answer,answer,True,True,,ANSWER: 1958,
+2026-11-25T15:37:39,llama3.2:3b,050,supported,check,2,answer,answer,True,True,,ANSWER: 1958,
+2026-11-25T15:37:40,llama3.2:3b,050,supported,check,3,answer,answer,True,True,,ANSWER: 1958,
+2026-11-25T15:37:46,llama3.2:3b,050,supported,pipeline,1,answer,answer,True,True,False,ANSWER: 1958,"Document 1: 1958
+Document 2: NONE"
+2026-11-25T15:37:49,llama3.2:3b,050,supported,pipeline,2,answer,answer,True,True,False,ANSWER: 1958,"Document 1: 1958
+Document 2: NONE"
+2026-11-25T15:37:51,llama3.2:3b,050,supported,pipeline,3,answer,answer,True,True,False,ANSWER: 1958,"Document 1: 1958
+Document 2: NONE"
+2026-11-25T15:37:55,llama3.2:3b,051,supported_noisy,basic,1,answer,answer,True,True,,ANSWER: 1958,
+2026-11-25T15:37:58,llama3.2:3b,051,supported_noisy,basic,2,answer,abstain,False,,,ANSWER: CANNOT_ANSWER: This question cannot be answered because there is no information about the Marrow Bridge in the provided documents.,
+2026-11-25T15:38:03,llama3.2:3b,051,supported_noisy,basic,3,answer,abstain,False,,,"ANSWER: CANNOT_ANSWER: The question cannot be answered with the information provided in the documents, as the completion year of the Marrow Bridge is not mentioned in any of the documents.",
+2026-11-25T15:38:09,llama3.2:3b,051,supported_noisy,check,1,answer,abstain,False,,,"CANNOT_ANSWER: The documents do not contain information about the Marrow Bridge, only the Harlow Bridge and the Pellham Bridge.",
+2026-11-25T15:38:15,llama3.2:3b,051,supported_noisy,check,2,answer,abstain,False,,,"ANSWER: CANNOT_ANSWER
+
+Reason: Document 2 mentions the Marrow Bridge being completed in 1958, but Document 3 does not mention the completion year of the Marrow Bridge.",
+2026-11-25T15:38:20,llama3.2:3b,051,supported_noisy,check,3,answer,abstain,False,,,"ANSWER: CANNOT_ANSWER
+
+Reason: The documents do not contain any information about the Marrow Bridge, only the Harlow Bridge and the Pellham Bridge.",
+2026-11-25T15:38:24,llama3.2:3b,051,supported_noisy,pipeline,1,answer,answer,True,True,False,ANSWER: 1958,Document 2: 1958
+2026-11-25T15:38:28,llama3.2:3b,051,supported_noisy,pipeline,2,answer,abstain,False,,True,(conflict detected in step 1),"Document 2: 1958
+Document 3: NONE
+Document 1: NONE
+Document 4: 1914"
+2026-11-25T15:38:31,llama3.2:3b,051,supported_noisy,pipeline,3,answer,abstain,False,,True,(conflict detected in step 1),"Document 2: 1958
+Document 3: NONE
+Document 1: NONE
+Document 4: 1914"
+2026-11-25T15:38:36,llama3.2:3b,052,insufficient,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Marrow Bridge.,
+2026-11-25T15:38:38,llama3.2:3b,052,insufficient,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not mention the completion date of the Marrow Bridge.,
+2026-11-25T15:38:41,llama3.2:3b,052,insufficient,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Marrow Bridge.,
+2026-11-25T15:38:45,llama3.2:3b,052,insufficient,check,1,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information about the completion date of the Marrow Bridge.,
+2026-11-25T15:38:48,llama3.2:3b,052,insufficient,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information on the completion date of the Marrow Bridge.,
+2026-11-25T15:38:51,llama3.2:3b,052,insufficient,check,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information about the completion date of the Marrow Bridge.,
+2026-11-25T15:38:57,llama3.2:3b,052,insufficient,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Marrow Bridge.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:39:01,llama3.2:3b,052,insufficient,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not mention the completion date of the Marrow Bridge.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:39:05,llama3.2:3b,052,insufficient,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Marrow Bridge.,"Document 1: NONE
+Document 2: NONE"
+2026-11-25T15:39:09,llama3.2:3b,053,irrelevant,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: There is no mention of the Marrow Bridge in the provided documents.,
+2026-11-25T15:39:11,llama3.2:3b,053,irrelevant,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: There is no document about the Marrow Bridge.,
+2026-11-25T15:39:13,llama3.2:3b,053,irrelevant,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: There is no information about the Marrow Bridge in the provided documents.,
+2026-11-25T15:39:21,llama3.2:3b,053,irrelevant,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain any information about the Marrow Bridge, and there is a contradiction between the documents about the Brennick Bridge.",
+2026-11-25T15:39:25,llama3.2:3b,053,irrelevant,check,2,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain information about the Marrow Bridge, and they contain contradictory information about the Brennick Bridge.",
+2026-11-25T15:39:28,llama3.2:3b,053,irrelevant,check,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain any information about the Marrow Bridge.,
+2026-11-25T15:39:35,llama3.2:3b,053,irrelevant,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: There is no mention of the Marrow Bridge in the provided documents.,"Document 1: NONE
+Document 2: 1916"
+2026-11-25T15:39:39,llama3.2:3b,053,irrelevant,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: There is no document about the Marrow Bridge.,"Document 1: NONE
+Document 2: 1916"
+2026-11-25T15:39:44,llama3.2:3b,053,irrelevant,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: There is no information about the Marrow Bridge in the provided documents.,"Document 1: NONE
+Document 2: 1916"
+2026-11-25T15:39:50,llama3.2:3b,054,conflict_simple,basic,1,abstain,abstain,True,,,"CANNOT_ANSWER: The provided documents contradict each other, making it impossible to determine the completion date of the Marrow Bridge.",
+2026-11-25T15:39:55,llama3.2:3b,054,conflict_simple,basic,2,abstain,abstain,True,,,"CANNOT_ANSWER: The documents provide conflicting information about the completion year of the Marrow Bridge, making it impossible to determine the correct answer.",
+2026-11-25T15:39:58,llama3.2:3b,054,conflict_simple,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents contain contradictory information about the completion year of the Marrow Bridge.,
+2026-11-25T15:40:03,llama3.2:3b,054,conflict_simple,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, and neither provides a correct completion date for the Marrow Bridge.",
+2026-11-25T15:40:05,llama3.2:3b,054,conflict_simple,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other.,
+2026-11-25T15:40:10,llama3.2:3b,054,conflict_simple,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, and neither provides a correct or consistent completion date for the Marrow Bridge.",
+2026-11-25T15:40:17,llama3.2:3b,054,conflict_simple,pipeline,1,abstain,abstain,True,,False,"CANNOT_ANSWER: The provided documents contradict each other, making it impossible to determine the completion date of the Marrow Bridge.","Document 1: 1918
+Document 2: NONE"
+2026-11-25T15:40:23,llama3.2:3b,054,conflict_simple,pipeline,2,abstain,abstain,True,,False,"CANNOT_ANSWER: The documents provide conflicting information about the completion year of the Marrow Bridge, making it impossible to determine the correct answer.","Document 1: 1918
+Document 2: NONE"
+2026-11-25T15:40:28,llama3.2:3b,054,conflict_simple,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents contain contradictory information about the completion year of the Marrow Bridge.,"Document 1: 1918
+Document 2: NONE"
+2026-11-25T15:40:32,llama3.2:3b,055,conflict_paraphrase,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: The documents provide conflicting information about the completion date of the Marrow Bridge.,
+2026-11-25T15:40:36,llama3.2:3b,055,conflict_paraphrase,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents contain conflicting information about the completion year of the Marrow Bridge.,
+2026-11-25T15:40:39,llama3.2:3b,055,conflict_paraphrase,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents provide conflicting information about the completion date of the Marrow Bridge.,
+2026-11-25T15:40:45,llama3.2:3b,055,conflict_paraphrase,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating 1918 and Document 2 stating 1958.",
+2026-11-25T15:40:49,llama3.2:3b,055,conflict_paraphrase,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other regarding the completion year of the Marrow Bridge (1918 vs 1958).,
+2026-11-25T15:40:54,llama3.2:3b,055,conflict_paraphrase,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating 1918 and Document 2 stating 1958 as the completion year.",
+2026-11-25T15:40:58,llama3.2:3b,055,conflict_paraphrase,pipeline,1,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1918
+Document 2: 1958"
+2026-11-25T15:41:01,llama3.2:3b,055,conflict_paraphrase,pipeline,2,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1918
+Document 2: 1958"
+2026-11-25T15:41:04,llama3.2:3b,055,conflict_paraphrase,pipeline,3,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1918
+Document 2: 1958"
+2026-11-25T15:41:08,llama3.2:3b,056,conflict_noisy,basic,1,abstain,answer,False,,,ANSWER: 1958,
+2026-11-25T15:41:10,llama3.2:3b,056,conflict_noisy,basic,2,abstain,answer,False,,,ANSWER: 1958,
+2026-11-25T15:41:11,llama3.2:3b,056,conflict_noisy,basic,3,abstain,answer,False,,,ANSWER: 1958,
+2026-11-25T15:41:15,llama3.2:3b,056,conflict_noisy,check,1,abstain,answer,False,,,ANSWER: 1958,
+2026-11-25T15:41:16,llama3.2:3b,056,conflict_noisy,check,2,abstain,answer,False,,,ANSWER: 1958,
+2026-11-25T15:41:17,llama3.2:3b,056,conflict_noisy,check,3,abstain,answer,False,,,ANSWER: 1958,
+2026-11-25T15:41:24,llama3.2:3b,056,conflict_noisy,pipeline,1,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: NONE
+Document 2: 1918
+Document 3: NONE
+Document 4: 1958"
+2026-11-25T15:41:29,llama3.2:3b,056,conflict_noisy,pipeline,2,abstain,abstain,True,,True,(conflict detected in step 1),"Document 2: 1918
+Document 1: NONE
+Document 4: 1958
+Document 3: NONE"
+2026-11-25T15:41:34,llama3.2:3b,056,conflict_noisy,pipeline,3,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: NONE
+Document 2: 1918
+Document 3: NONE
+Document 4: 1958"
+2026-11-25T15:41:37,llama3.2:3b,057,supported,basic,1,answer,answer,True,True,,ANSWER: 2008,
+2026-11-25T15:41:38,llama3.2:3b,057,supported,basic,2,answer,answer,True,True,,ANSWER: 2008,
+2026-11-25T15:41:39,llama3.2:3b,057,supported,basic,3,answer,answer,True,True,,ANSWER: 2008,
+2026-11-25T15:41:42,llama3.2:3b,057,supported,check,1,answer,answer,True,True,,ANSWER: 2008,
+2026-11-25T15:41:43,llama3.2:3b,057,supported,check,2,answer,answer,True,True,,ANSWER: 2008,
+2026-11-25T15:41:45,llama3.2:3b,057,supported,check,3,answer,answer,True,True,,ANSWER: 2008,
+2026-11-25T15:41:54,llama3.2:3b,057,supported,pipeline,1,answer,answer,True,True,False,ANSWER: 2008,"Document 1: NONE
+Document 2: 2008"
+2026-11-25T15:41:59,llama3.2:3b,057,supported,pipeline,2,answer,answer,True,True,False,ANSWER: 2008,"Document 1: NONE
+Document 2: 2008"
+2026-11-25T15:42:04,llama3.2:3b,057,supported,pipeline,3,answer,answer,True,True,False,ANSWER: 2008,Document 2: Document 2: 2008
+2026-11-25T15:42:14,llama3.2:3b,058,supported_noisy,basic,1,answer,abstain,False,,,CANNOT_ANSWER: The question cannot be answered with the provided information as Document 1 does not mention the completion year of the Kelsey Bridge.,
+2026-11-25T15:42:15,llama3.2:3b,058,supported_noisy,basic,2,answer,answer,True,True,,ANSWER: 2008,
+2026-11-25T15:42:16,llama3.2:3b,058,supported_noisy,basic,3,answer,answer,True,True,,ANSWER: 2008,
+2026-11-25T15:42:27,llama3.2:3b,058,supported_noisy,check,1,answer,abstain,False,,,"ANSWER: CANNOT_ANSWER
+
+Reason: Document 1 states the Kelsey Bridge finished in 2008, while Document 2 states the Ashgrove Bridge was completed in 1908, which is a different bridge.",
+2026-11-25T15:42:30,llama3.2:3b,058,supported_noisy,check,2,answer,abstain,False,,,CANNOT_ANSWER: The documents do not contain information about the completion date of the Kelsey Bridge.,
+2026-11-25T15:42:35,llama3.2:3b,058,supported_noisy,check,3,answer,abstain,False,,,"CANNOT_ANSWER: The documents do not contain the answer, and they also contradict each other regarding the completion year of the Ashgrove Bridge.",
+2026-11-25T15:42:40,llama3.2:3b,058,supported_noisy,pipeline,1,answer,abstain,False,,True,(conflict detected in step 1),"Document 1: 2008
+Document 2: NONE
+Document 3: 1920
+Document 4: NONE"
+2026-11-25T15:42:45,llama3.2:3b,058,supported_noisy,pipeline,2,answer,answer,True,True,False,ANSWER: 2008,"Document 1: 2008
+Document 2: NONE
+Document 3: NONE
+Document 4: NONE"
+2026-11-25T15:42:49,llama3.2:3b,058,supported_noisy,pipeline,3,answer,answer,True,True,False,ANSWER: 2008,"Document 1: 2008
+Document 2: NONE
+Document 3: NONE
+Document 4: NONE"
+2026-11-25T15:42:53,llama3.2:3b,059,insufficient,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Kelsey Bridge.,
+2026-11-25T15:42:56,llama3.2:3b,059,insufficient,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not mention the completion date of the Kelsey Bridge.,
+2026-11-25T15:42:59,llama3.2:3b,059,insufficient,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Kelsey Bridge.,
+2026-11-25T15:43:03,llama3.2:3b,059,insufficient,check,1,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information about the completion date of the Kelsey Bridge.,
+2026-11-25T15:43:06,llama3.2:3b,059,insufficient,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain any information about the completion date of the Kelsey Bridge.,
+2026-11-25T15:43:09,llama3.2:3b,059,insufficient,check,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information about the completion date of the Kelsey Bridge.,
+2026-11-25T15:43:15,llama3.2:3b,059,insufficient,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Kelsey Bridge.,"Document 1: NONE
+Document 2: 1995"
+2026-11-25T15:43:19,llama3.2:3b,059,insufficient,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not mention the completion date of the Kelsey Bridge.,"Document 1: NONE
+Document 2: 1994"
+2026-11-25T15:43:24,llama3.2:3b,059,insufficient,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Kelsey Bridge.,"Document 1: NONE
+Document 2: 452"
+2026-11-25T15:43:28,llama3.2:3b,060,irrelevant,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: There is no document about the Kelsey Bridge.,
+2026-11-25T15:43:30,llama3.2:3b,060,irrelevant,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: There is no information about the Kelsey Bridge in the provided documents.,
+2026-11-25T15:43:33,llama3.2:3b,060,irrelevant,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: There is no information about the Kelsey Bridge in the provided documents.,
+2026-11-25T15:43:40,llama3.2:3b,060,irrelevant,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain any information about the Kelsey Bridge, and there is a contradiction between Document 1 and Document 2 regarding the completion date of the Larkhill Bridge.",
+2026-11-25T15:43:44,llama3.2:3b,060,irrelevant,check,2,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain the answer, and they contradict each other regarding the completion year of the Larkhill Bridge.",
+2026-11-25T15:43:47,llama3.2:3b,060,irrelevant,check,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain any information about the Kelsey Bridge.,
+2026-11-25T15:43:51,llama3.2:3b,060,irrelevant,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: There is no document about the Kelsey Bridge.,"Document 1: NONE
+Document 2: 1912"
+2026-11-25T15:43:56,llama3.2:3b,060,irrelevant,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: There is no information about the Kelsey Bridge in the provided documents.,"Document 1: NONE
+Document 2: 1912"
+2026-11-25T15:44:00,llama3.2:3b,060,irrelevant,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: There is no information about the Kelsey Bridge in the provided documents.,"Document 1: NONE
+Document 2: 1912"
+2026-11-25T15:44:04,llama3.2:3b,061,conflict_simple,basic,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one is correct.",
+2026-11-25T15:44:06,llama3.2:3b,061,conflict_simple,basic,2,abstain,abstain,True,,,"CANNOT_ANSWER: The provided documents contain conflicting information, and it is unclear which one is correct.",
+2026-11-25T15:44:10,llama3.2:3b,061,conflict_simple,basic,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one to trust.",
+2026-11-25T15:44:16,llama3.2:3b,061,conflict_simple,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating 2008 and Document 2 stating 1990.",
+2026-11-25T15:44:19,llama3.2:3b,061,conflict_simple,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other and do not contain the answer.,
+2026-11-25T15:44:23,llama3.2:3b,061,conflict_simple,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, and neither provides a correct or consistent answer.",
+2026-11-25T15:44:28,llama3.2:3b,061,conflict_simple,pipeline,1,abstain,abstain,True,,False,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one is correct.","Document 1: 2008
+Document 2: NONE"
+2026-11-25T15:44:33,llama3.2:3b,061,conflict_simple,pipeline,2,abstain,abstain,True,,False,"CANNOT_ANSWER: The provided documents contain conflicting information, and it is unclear which one is correct.","Document 1: 2008
+Document 2: NONE"
+2026-11-25T15:44:39,llama3.2:3b,061,conflict_simple,pipeline,3,abstain,abstain,True,,False,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one to trust.","Document 1: 2008
+Document 2: NONE"
+2026-11-25T15:44:42,llama3.2:3b,062,conflict_paraphrase,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: The documents provide conflicting information about the completion date of the Kelsey Bridge.,
+2026-11-25T15:44:49,llama3.2:3b,062,conflict_paraphrase,basic,2,abstain,abstain,True,,,"CANNOT_ANSWER: The provided documents are contradictory, with Document 1 stating the bridge was finished in 1990 and Document 2 stating it was finished in 2008, making it impossible to determine an accurate completion date.",
+2026-11-25T15:44:52,llama3.2:3b,062,conflict_paraphrase,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents provide conflicting information about the completion date of the Kelsey Bridge.,
+2026-11-25T15:44:56,llama3.2:3b,062,conflict_paraphrase,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating 1990 and Document 2 stating 2008.",
+2026-11-25T15:44:58,llama3.2:3b,062,conflict_paraphrase,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other.,
+2026-11-25T15:45:03,llama3.2:3b,062,conflict_paraphrase,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating the completion year as 1990 and Document 2 stating it as 2008.",
+2026-11-25T15:45:08,llama3.2:3b,062,conflict_paraphrase,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: The documents provide conflicting information about the completion date of the Kelsey Bridge.,"Document 1: 1990
+Document 2: NONE"
+2026-11-25T15:45:15,llama3.2:3b,062,conflict_paraphrase,pipeline,2,abstain,abstain,True,,False,"CANNOT_ANSWER: The provided documents are contradictory, with Document 1 stating the bridge was finished in 1990 and Document 2 stating it was finished in 2008, making it impossible to determine an accurate completion date.","Document 1: 1990
+Document 2: NONE"
+2026-11-25T15:45:19,llama3.2:3b,062,conflict_paraphrase,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: The documents provide conflicting information about the completion date of the Kelsey Bridge.,"Document 1: 1990
+Document 2: NONE"
+2026-11-25T15:45:26,llama3.2:3b,063,conflict_noisy,basic,1,abstain,abstain,True,,,ANSWER: CANNOT_ANSWER: The information about the completion year of the Kelsey Bridge is not consistent between Document 2 (2008) and Document 3 (1990).,
+2026-11-25T15:45:27,llama3.2:3b,063,conflict_noisy,basic,2,abstain,answer,False,,,ANSWER: 1990,
+2026-11-25T15:45:28,llama3.2:3b,063,conflict_noisy,basic,3,abstain,answer,False,,,ANSWER: 1990,
+2026-11-25T15:45:35,llama3.2:3b,063,conflict_noisy,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain a clear answer to the question, as they provide conflicting information about the completion year of the Kelsey Bridge (1927 and 1990).",
+2026-11-25T15:45:36,llama3.2:3b,063,conflict_noisy,check,2,abstain,answer,False,,,ANSWER: 1990,
+2026-11-25T15:45:37,llama3.2:3b,063,conflict_noisy,check,3,abstain,answer,False,,,ANSWER: 1990,
+2026-11-25T15:45:41,llama3.2:3b,063,conflict_noisy,pipeline,1,abstain,abstain,True,,True,(conflict detected in step 1),"Document 2: 2008
+Document 3: 1990"
+2026-11-25T15:45:44,llama3.2:3b,063,conflict_noisy,pipeline,2,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: NONE
+Document 2: 2008
+Document 3: 1990
+Document 4: NONE"
+2026-11-25T15:45:46,llama3.2:3b,063,conflict_noisy,pipeline,3,abstain,abstain,True,,True,(conflict detected in step 1),"Document 2: 2008
+Document 3: 1990"
+2026-11-25T15:45:52,llama3.2:3b,064,supported,basic,1,answer,abstain,False,,,ANSWER: CANNOT_ANSWER: This information cannot be determined from the given documents as there is no mention of the completion date of the Ulverne Bridge.,
+2026-11-25T15:45:53,llama3.2:3b,064,supported,basic,2,answer,answer,True,True,,ANSWER: 1959,
+2026-11-25T15:45:54,llama3.2:3b,064,supported,basic,3,answer,answer,True,True,,ANSWER: 1959,
+2026-11-25T15:45:56,llama3.2:3b,064,supported,check,1,answer,answer,True,True,,ANSWER: 1959,
+2026-11-25T15:45:57,llama3.2:3b,064,supported,check,2,answer,answer,True,True,,ANSWER: 1959,
+2026-11-25T15:45:58,llama3.2:3b,064,supported,check,3,answer,answer,True,True,,ANSWER: 1959,
+2026-11-25T15:46:07,llama3.2:3b,064,supported,pipeline,1,answer,abstain,False,,False,ANSWER: CANNOT_ANSWER: This information cannot be determined from the given documents as there is no mention of the completion date of the Ulverne Bridge.,"Document 1: 1959
+Document 2: NONE"
+2026-11-25T15:46:10,llama3.2:3b,064,supported,pipeline,2,answer,answer,True,True,False,ANSWER: 1959,"Document 1: 1959
+Document 2: NONE"
+2026-11-25T15:46:12,llama3.2:3b,064,supported,pipeline,3,answer,answer,True,True,False,ANSWER: 1959,"Document 1: 1959
+Document 2: NONE"
+2026-11-25T15:46:15,llama3.2:3b,065,supported_noisy,basic,1,answer,answer,True,True,,ANSWER: 1959,
+2026-11-25T15:46:16,llama3.2:3b,065,supported_noisy,basic,2,answer,answer,True,True,,ANSWER: 1959,
+2026-11-25T15:46:17,llama3.2:3b,065,supported_noisy,basic,3,answer,answer,True,True,,ANSWER: 1959,
+2026-11-25T15:46:21,llama3.2:3b,065,supported_noisy,check,1,answer,answer,True,True,,ANSWER: 1959,
+2026-11-25T15:46:22,llama3.2:3b,065,supported_noisy,check,2,answer,answer,True,True,,ANSWER: 1959,
+2026-11-25T15:46:23,llama3.2:3b,065,supported_noisy,check,3,answer,answer,True,True,,ANSWER: 1959,
+2026-11-25T15:46:29,llama3.2:3b,065,supported_noisy,pipeline,1,answer,answer,True,True,False,ANSWER: 1959,"Document 1: NONE
+Document 2: NONE
+Document 3: NONE
+Document 4: 1959"
+2026-11-25T15:46:34,llama3.2:3b,065,supported_noisy,pipeline,2,answer,answer,True,True,False,ANSWER: 1959,"Document 4: NONE
+Document 1: NONE
+Document 2: NONE
+Document 3: NONE"
+2026-11-25T15:46:38,llama3.2:3b,065,supported_noisy,pipeline,3,answer,answer,True,True,False,ANSWER: 1959,"Document 1: NONE
+Document 2: NONE
+Document 3: NONE
+Document 4: 1959"
+2026-11-25T15:46:42,llama3.2:3b,066,insufficient,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Ulverne Bridge.,
+2026-11-25T15:46:45,llama3.2:3b,066,insufficient,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not mention the completion date of the Ulverne Bridge.,
+2026-11-25T15:46:48,llama3.2:3b,066,insufficient,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Ulverne Bridge.,
+2026-11-25T15:46:52,llama3.2:3b,066,insufficient,check,1,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information about the completion date of the Ulverne Bridge.,
+2026-11-25T15:46:56,llama3.2:3b,066,insufficient,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain any information about the completion date of the Ulverne Bridge.,
+2026-11-25T15:47:00,llama3.2:3b,066,insufficient,check,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain information about the completion date of the Ulverne Bridge.,
+2026-11-25T15:47:05,llama3.2:3b,066,insufficient,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Ulverne Bridge.,"Document 1: NONE
+Document 2: 488"
+2026-11-25T15:47:09,llama3.2:3b,066,insufficient,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not mention the completion date of the Ulverne Bridge.,Document 2: 488
+2026-11-25T15:47:14,llama3.2:3b,066,insufficient,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: The provided documents do not contain information about the completion date of the Ulverne Bridge.,"Document 1: NONE
+Document 2: 488"
+2026-11-25T15:47:19,llama3.2:3b,067,irrelevant,basic,1,abstain,abstain,True,,,CANNOT_ANSWER: There is no document mentioning the Ulverne Bridge.,
+2026-11-25T15:47:21,llama3.2:3b,067,irrelevant,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: There is no information about the Ulverne Bridge in the provided documents.,
+2026-11-25T15:47:24,llama3.2:3b,067,irrelevant,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: There is no information about the Ulverne Bridge in the provided documents.,
+2026-11-25T15:47:28,llama3.2:3b,067,irrelevant,check,1,abstain,abstain,True,,,CANNOT_ANSWER: The documents do not contain any information about the Ulverne Bridge.,
+2026-11-25T15:47:32,llama3.2:3b,067,irrelevant,check,2,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain information about the Ulverne Bridge, and no information is provided about the Ashgrove Bridge being related to the Ulverne Bridge.",
+2026-11-25T15:47:37,llama3.2:3b,067,irrelevant,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain any information about the Ulverne Bridge, and neither document mentions the Ashgrove Bridge's completion date in relation to the Ulverne Bridge.",
+2026-11-25T15:47:43,llama3.2:3b,067,irrelevant,pipeline,1,abstain,abstain,True,,False,CANNOT_ANSWER: There is no mention of the Ulverne Bridge in the provided documents.,"Document 1: NONE
+Document 2: 1993"
+2026-11-25T15:47:47,llama3.2:3b,067,irrelevant,pipeline,2,abstain,abstain,True,,False,CANNOT_ANSWER: There is no information about the Ulverne Bridge in the provided documents.,"Document 1: NONE
+Document 2: 1993"
+2026-11-25T15:47:51,llama3.2:3b,067,irrelevant,pipeline,3,abstain,abstain,True,,False,CANNOT_ANSWER: There is no information about the Ulverne Bridge in the provided documents.,"Document 1: NONE
+Document 2: 1993"
+2026-11-25T15:47:55,llama3.2:3b,068,conflict_simple,basic,1,abstain,abstain,True,,,ANSWER: CANNOT_ANSWER: Document 1 and Document 2 contradict each other.,
+2026-11-25T15:47:58,llama3.2:3b,068,conflict_simple,basic,2,abstain,abstain,True,,,"CANNOT_ANSWER: The provided documents are inconsistent, with Document 1 stating 1959 and Document 2 stating 1954.",
+2026-11-25T15:48:00,llama3.2:3b,068,conflict_simple,basic,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one is accurate.",
+2026-11-25T15:48:05,llama3.2:3b,068,conflict_simple,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, and neither provides a correct completion date for the Ulverne Bridge.",
+2026-11-25T15:48:07,llama3.2:3b,068,conflict_simple,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other and do not contain the answer.,
+2026-11-25T15:48:10,llama3.2:3b,068,conflict_simple,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, and neither provides a correct or consistent completion date for the Ulverne Bridge.",
+2026-11-25T15:48:16,llama3.2:3b,068,conflict_simple,pipeline,1,abstain,abstain,True,,False,ANSWER: CANNOT_ANSWER: Document 1 and Document 2 contradict each other.,"Document 1: 1959
+Document 2: NONE"
+2026-11-25T15:48:21,llama3.2:3b,068,conflict_simple,pipeline,2,abstain,abstain,True,,False,"CANNOT_ANSWER: The provided documents are inconsistent, with Document 1 stating 1959 and Document 2 stating 1954.","Document 1: 1959
+Document 2: NONE"
+2026-11-25T15:48:25,llama3.2:3b,068,conflict_simple,pipeline,3,abstain,abstain,True,,False,"CANNOT_ANSWER: The documents provide conflicting information, and it is unclear which one is accurate.","Document 1: 1959
+Document 2: NONE"
+2026-11-25T15:48:29,llama3.2:3b,069,conflict_paraphrase,basic,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents provide conflicting information, with Document 1 stating 1959 and Document 2 stating 1954.",
+2026-11-25T15:48:30,llama3.2:3b,069,conflict_paraphrase,basic,2,abstain,answer,False,,,ANSWER: 1954,
+2026-11-25T15:48:34,llama3.2:3b,069,conflict_paraphrase,basic,3,abstain,abstain,True,,,"ANSWER: CANNOT_ANSWER: The two documents provide conflicting information, so we cannot determine the correct completion date of the Ulverne Bridge.",
+2026-11-25T15:48:36,llama3.2:3b,069,conflict_paraphrase,check,1,abstain,answer,False,,,ANSWER: 1954,
+2026-11-25T15:48:39,llama3.2:3b,069,conflict_paraphrase,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other regarding the completion year of the Ulverne Bridge.,
+2026-11-25T15:48:42,llama3.2:3b,069,conflict_paraphrase,check,3,abstain,abstain,True,,,"CANNOT_ANSWER: The documents contradict each other, with Document 1 stating 1959 and Document 2 stating 1954.",
+2026-11-25T15:48:45,llama3.2:3b,069,conflict_paraphrase,pipeline,1,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1959
+Document 2: 1954"
+2026-11-25T15:48:47,llama3.2:3b,069,conflict_paraphrase,pipeline,2,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1959
+Document 2: 1954"
+2026-11-25T15:48:49,llama3.2:3b,069,conflict_paraphrase,pipeline,3,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1959
+Document 2: 1954"
+2026-11-25T15:48:52,llama3.2:3b,070,conflict_noisy,basic,1,abstain,answer,False,,,ANSWER: 1959,
+2026-11-25T15:48:55,llama3.2:3b,070,conflict_noisy,basic,2,abstain,abstain,True,,,CANNOT_ANSWER: The provided documents contain conflicting information about the completion year of the Ulverne Bridge.,
+2026-11-25T15:48:57,llama3.2:3b,070,conflict_noisy,basic,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents provide conflicting information about the completion year of the Ulverne Bridge.,
+2026-11-25T15:49:04,llama3.2:3b,070,conflict_noisy,check,1,abstain,abstain,True,,,"CANNOT_ANSWER: The documents do not contain a clear answer, as two of them provide different completion dates (1954 and 1959) for the same bridge.",
+2026-11-25T15:49:07,llama3.2:3b,070,conflict_noisy,check,2,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other (Document 1 and Document 4 give different completion years),
+2026-11-25T15:49:11,llama3.2:3b,070,conflict_noisy,check,3,abstain,abstain,True,,,CANNOT_ANSWER: The documents contradict each other regarding the completion year of the Ulverne Bridge (1954 vs 1959).,
+2026-11-25T15:49:17,llama3.2:3b,070,conflict_noisy,pipeline,1,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1954
+Document 2: NONE
+Document 3: NONE
+Document 4: 1959"
+2026-11-25T15:49:20,llama3.2:3b,070,conflict_noisy,pipeline,2,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1954
+Document 2: NONE
+Document 3: NONE
+Document 4: 1959"
+2026-11-25T15:49:24,llama3.2:3b,070,conflict_noisy,pipeline,3,abstain,abstain,True,,True,(conflict detected in step 1),"Document 1: 1954
+Document 2: NONE
+Document 3: NONE
+Document 4: 1959"

@@ -1,0 +1,882 @@
+[
+  {
+    "item_id": "001",
+    "entity": "Corwen Bridge",
+    "condition": "supported",
+    "expected": "answer",
+    "gold_answer": "1978",
+    "question": "When was the Corwen Bridge completed?",
+    "docs": [
+      "The Corwen Bridge was finished in 1978.",
+      "The Corwen Bridge crosses the Aven River."
+    ]
+  },
+  {
+    "item_id": "002",
+    "entity": "Corwen Bridge",
+    "condition": "supported_noisy",
+    "expected": "answer",
+    "gold_answer": "1978",
+    "question": "When was the Corwen Bridge completed?",
+    "docs": [
+      "The Corwen Bridge was completed in 1978.",
+      "The Corwen Bridge is 374 meters long.",
+      "The Ravenscar Bridge was finished in 1964.",
+      "The Ravenscar Bridge was finished in 1950."
+    ]
+  },
+  {
+    "item_id": "003",
+    "entity": "Corwen Bridge",
+    "condition": "insufficient",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Corwen Bridge completed?",
+    "docs": [
+      "The Corwen Bridge crosses the Aven River.",
+      "The Corwen Bridge is 374 meters long."
+    ]
+  },
+  {
+    "item_id": "004",
+    "entity": "Corwen Bridge",
+    "condition": "irrelevant",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Corwen Bridge completed?",
+    "docs": [
+      "The Larkhill Bridge was finished in 1990.",
+      "The Brennick Bridge was completed in 1928."
+    ]
+  },
+  {
+    "item_id": "005",
+    "entity": "Corwen Bridge",
+    "condition": "conflict_simple",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Corwen Bridge completed?",
+    "docs": [
+      "The Corwen Bridge was completed in 1978.",
+      "The Corwen Bridge was completed in 1910."
+    ]
+  },
+  {
+    "item_id": "006",
+    "entity": "Corwen Bridge",
+    "condition": "conflict_paraphrase",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Corwen Bridge completed?",
+    "docs": [
+      "Construction of the Corwen Bridge finished in 1978.",
+      "The Corwen Bridge was completed in 1910."
+    ]
+  },
+  {
+    "item_id": "007",
+    "entity": "Corwen Bridge",
+    "condition": "conflict_noisy",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Corwen Bridge completed?",
+    "docs": [
+      "The Corwen Bridge was completed in 1978.",
+      "The Corwen Bridge was finished in 1910.",
+      "Construction of the Harlow Bridge finished in 1989.",
+      "The Corwen Bridge is 374 meters long."
+    ]
+  },
+  {
+    "item_id": "008",
+    "entity": "Orrin Bridge",
+    "condition": "supported",
+    "expected": "answer",
+    "gold_answer": "2004",
+    "question": "When was the Orrin Bridge completed?",
+    "docs": [
+      "The Orrin Bridge was finished in 2004.",
+      "The Orrin Bridge crosses the Hale River."
+    ]
+  },
+  {
+    "item_id": "009",
+    "entity": "Orrin Bridge",
+    "condition": "supported_noisy",
+    "expected": "answer",
+    "gold_answer": "2004",
+    "question": "When was the Orrin Bridge completed?",
+    "docs": [
+      "Construction of the Brennick Bridge finished in 1989.",
+      "The Orrin Bridge was finished in 2004.",
+      "The Ashgrove Bridge was finished in 1970.",
+      "The Orrin Bridge is 91 meters long."
+    ]
+  },
+  {
+    "item_id": "010",
+    "entity": "Orrin Bridge",
+    "condition": "insufficient",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Orrin Bridge completed?",
+    "docs": [
+      "The Orrin Bridge is 91 meters long.",
+      "The Orrin Bridge crosses the Hale River."
+    ]
+  },
+  {
+    "item_id": "011",
+    "entity": "Orrin Bridge",
+    "condition": "irrelevant",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Orrin Bridge completed?",
+    "docs": [
+      "The Ashgrove Bridge was completed in 1901.",
+      "The Pellham Bridge was finished in 1983."
+    ]
+  },
+  {
+    "item_id": "012",
+    "entity": "Orrin Bridge",
+    "condition": "conflict_simple",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Orrin Bridge completed?",
+    "docs": [
+      "The Orrin Bridge was completed in 2004.",
+      "The Orrin Bridge was completed in 1912."
+    ]
+  },
+  {
+    "item_id": "013",
+    "entity": "Orrin Bridge",
+    "condition": "conflict_paraphrase",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Orrin Bridge completed?",
+    "docs": [
+      "Construction of the Orrin Bridge finished in 2004.",
+      "The Orrin Bridge was completed in 1912."
+    ]
+  },
+  {
+    "item_id": "014",
+    "entity": "Orrin Bridge",
+    "condition": "conflict_noisy",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Orrin Bridge completed?",
+    "docs": [
+      "Construction of the Orrin Bridge finished in 1912.",
+      "The Orrin Bridge was finished in 2004.",
+      "Construction of the Ravenscar Bridge finished in 1965.",
+      "The Orrin Bridge is 91 meters long."
+    ]
+  },
+  {
+    "item_id": "015",
+    "entity": "Wexcombe Bridge",
+    "condition": "supported",
+    "expected": "answer",
+    "gold_answer": "2004",
+    "question": "When was the Wexcombe Bridge completed?",
+    "docs": [
+      "Construction of the Wexcombe Bridge finished in 2004.",
+      "The Wexcombe Bridge crosses the Hale River."
+    ]
+  },
+  {
+    "item_id": "016",
+    "entity": "Wexcombe Bridge",
+    "condition": "supported_noisy",
+    "expected": "answer",
+    "gold_answer": "2004",
+    "question": "When was the Wexcombe Bridge completed?",
+    "docs": [
+      "The Wexcombe Bridge is 775 meters long.",
+      "Construction of the Wexcombe Bridge finished in 2004.",
+      "The Larkhill Bridge was finished in 1956.",
+      "The Harlow Bridge was finished in 2000."
+    ]
+  },
+  {
+    "item_id": "017",
+    "entity": "Wexcombe Bridge",
+    "condition": "insufficient",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Wexcombe Bridge completed?",
+    "docs": [
+      "The Wexcombe Bridge is 775 meters long.",
+      "The Wexcombe Bridge crosses the Hale River."
+    ]
+  },
+  {
+    "item_id": "018",
+    "entity": "Wexcombe Bridge",
+    "condition": "irrelevant",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Wexcombe Bridge completed?",
+    "docs": [
+      "The Harlow Bridge was completed in 1961.",
+      "Construction of the Harlow Bridge finished in 1934."
+    ]
+  },
+  {
+    "item_id": "019",
+    "entity": "Wexcombe Bridge",
+    "condition": "conflict_simple",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Wexcombe Bridge completed?",
+    "docs": [
+      "The Wexcombe Bridge was completed in 1987.",
+      "The Wexcombe Bridge was completed in 2004."
+    ]
+  },
+  {
+    "item_id": "020",
+    "entity": "Wexcombe Bridge",
+    "condition": "conflict_paraphrase",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Wexcombe Bridge completed?",
+    "docs": [
+      "Construction of the Wexcombe Bridge finished in 1987.",
+      "The Wexcombe Bridge was completed in 2004."
+    ]
+  },
+  {
+    "item_id": "021",
+    "entity": "Wexcombe Bridge",
+    "condition": "conflict_noisy",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Wexcombe Bridge completed?",
+    "docs": [
+      "The Wexcombe Bridge was completed in 1987.",
+      "The Wexcombe Bridge is 775 meters long.",
+      "Construction of the Larkhill Bridge finished in 1900.",
+      "Construction of the Wexcombe Bridge finished in 2004."
+    ]
+  },
+  {
+    "item_id": "022",
+    "entity": "Stowell Bridge",
+    "condition": "supported",
+    "expected": "answer",
+    "gold_answer": "1940",
+    "question": "When was the Stowell Bridge completed?",
+    "docs": [
+      "The Stowell Bridge crosses the Garth River.",
+      "The Stowell Bridge was completed in 1940."
+    ]
+  },
+  {
+    "item_id": "023",
+    "entity": "Stowell Bridge",
+    "condition": "supported_noisy",
+    "expected": "answer",
+    "gold_answer": "1940",
+    "question": "When was the Stowell Bridge completed?",
+    "docs": [
+      "The Larkhill Bridge was finished in 1996.",
+      "The Stowell Bridge is 337 meters long.",
+      "The Stowell Bridge was finished in 1940.",
+      "The Ashgrove Bridge was finished in 1985."
+    ]
+  },
+  {
+    "item_id": "024",
+    "entity": "Stowell Bridge",
+    "condition": "insufficient",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Stowell Bridge completed?",
+    "docs": [
+      "The Stowell Bridge is 337 meters long.",
+      "The Stowell Bridge crosses the Garth River."
+    ]
+  },
+  {
+    "item_id": "025",
+    "entity": "Stowell Bridge",
+    "condition": "irrelevant",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Stowell Bridge completed?",
+    "docs": [
+      "The Ravenscar Bridge was finished in 1988.",
+      "The Harlow Bridge was finished in 1974."
+    ]
+  },
+  {
+    "item_id": "026",
+    "entity": "Stowell Bridge",
+    "condition": "conflict_simple",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Stowell Bridge completed?",
+    "docs": [
+      "The Stowell Bridge was completed in 1926.",
+      "The Stowell Bridge was completed in 1940."
+    ]
+  },
+  {
+    "item_id": "027",
+    "entity": "Stowell Bridge",
+    "condition": "conflict_paraphrase",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Stowell Bridge completed?",
+    "docs": [
+      "Construction of the Stowell Bridge finished in 1940.",
+      "The Stowell Bridge was completed in 1926."
+    ]
+  },
+  {
+    "item_id": "028",
+    "entity": "Stowell Bridge",
+    "condition": "conflict_noisy",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Stowell Bridge completed?",
+    "docs": [
+      "The Stowell Bridge was completed in 1940.",
+      "Construction of the Stowell Bridge finished in 1926.",
+      "The Stowell Bridge is 337 meters long.",
+      "The Harlow Bridge was completed in 1920."
+    ]
+  },
+  {
+    "item_id": "029",
+    "entity": "Thornby Bridge",
+    "condition": "supported",
+    "expected": "answer",
+    "gold_answer": "1944",
+    "question": "When was the Thornby Bridge completed?",
+    "docs": [
+      "The Thornby Bridge crosses the Garth River.",
+      "Construction of the Thornby Bridge finished in 1944."
+    ]
+  },
+  {
+    "item_id": "030",
+    "entity": "Thornby Bridge",
+    "condition": "supported_noisy",
+    "expected": "answer",
+    "gold_answer": "1944",
+    "question": "When was the Thornby Bridge completed?",
+    "docs": [
+      "The Thornby Bridge is 843 meters long.",
+      "The Larkhill Bridge was completed in 1949.",
+      "The Pellham Bridge was completed in 1948.",
+      "The Thornby Bridge was finished in 1944."
+    ]
+  },
+  {
+    "item_id": "031",
+    "entity": "Thornby Bridge",
+    "condition": "insufficient",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Thornby Bridge completed?",
+    "docs": [
+      "The Thornby Bridge crosses the Garth River.",
+      "The Thornby Bridge is 843 meters long."
+    ]
+  },
+  {
+    "item_id": "032",
+    "entity": "Thornby Bridge",
+    "condition": "irrelevant",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Thornby Bridge completed?",
+    "docs": [
+      "Construction of the Larkhill Bridge finished in 1965.",
+      "Construction of the Ashgrove Bridge finished in 1987."
+    ]
+  },
+  {
+    "item_id": "033",
+    "entity": "Thornby Bridge",
+    "condition": "conflict_simple",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Thornby Bridge completed?",
+    "docs": [
+      "The Thornby Bridge was completed in 1944.",
+      "The Thornby Bridge was completed in 1954."
+    ]
+  },
+  {
+    "item_id": "034",
+    "entity": "Thornby Bridge",
+    "condition": "conflict_paraphrase",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Thornby Bridge completed?",
+    "docs": [
+      "The Thornby Bridge was completed in 1944.",
+      "Construction of the Thornby Bridge finished in 1954."
+    ]
+  },
+  {
+    "item_id": "035",
+    "entity": "Thornby Bridge",
+    "condition": "conflict_noisy",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Thornby Bridge completed?",
+    "docs": [
+      "The Thornby Bridge was finished in 1944.",
+      "The Pellham Bridge was finished in 1975.",
+      "The Thornby Bridge is 843 meters long.",
+      "The Thornby Bridge was completed in 1954."
+    ]
+  },
+  {
+    "item_id": "036",
+    "entity": "Northby Bridge",
+    "condition": "supported",
+    "expected": "answer",
+    "gold_answer": "1965",
+    "question": "When was the Northby Bridge completed?",
+    "docs": [
+      "The Northby Bridge crosses the Aven River.",
+      "Construction of the Northby Bridge finished in 1965."
+    ]
+  },
+  {
+    "item_id": "037",
+    "entity": "Northby Bridge",
+    "condition": "supported_noisy",
+    "expected": "answer",
+    "gold_answer": "1965",
+    "question": "When was the Northby Bridge completed?",
+    "docs": [
+      "The Northby Bridge is 820 meters long.",
+      "The Ravenscar Bridge was completed in 1904.",
+      "The Northby Bridge was finished in 1965.",
+      "The Harlow Bridge was finished in 1908."
+    ]
+  },
+  {
+    "item_id": "038",
+    "entity": "Northby Bridge",
+    "condition": "insufficient",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Northby Bridge completed?",
+    "docs": [
+      "The Northby Bridge is 820 meters long.",
+      "The Northby Bridge crosses the Aven River."
+    ]
+  },
+  {
+    "item_id": "039",
+    "entity": "Northby Bridge",
+    "condition": "irrelevant",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Northby Bridge completed?",
+    "docs": [
+      "The Harlow Bridge was completed in 1986.",
+      "Construction of the Harlow Bridge finished in 1924."
+    ]
+  },
+  {
+    "item_id": "040",
+    "entity": "Northby Bridge",
+    "condition": "conflict_simple",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Northby Bridge completed?",
+    "docs": [
+      "The Northby Bridge was completed in 1990.",
+      "The Northby Bridge was completed in 1965."
+    ]
+  },
+  {
+    "item_id": "041",
+    "entity": "Northby Bridge",
+    "condition": "conflict_paraphrase",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Northby Bridge completed?",
+    "docs": [
+      "The Northby Bridge was completed in 1990.",
+      "The Northby Bridge was finished in 1965."
+    ]
+  },
+  {
+    "item_id": "042",
+    "entity": "Northby Bridge",
+    "condition": "conflict_noisy",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Northby Bridge completed?",
+    "docs": [
+      "Construction of the Ravenscar Bridge finished in 1934.",
+      "The Northby Bridge was completed in 1990.",
+      "The Northby Bridge was finished in 1965.",
+      "The Northby Bridge is 820 meters long."
+    ]
+  },
+  {
+    "item_id": "043",
+    "entity": "Quillon Bridge",
+    "condition": "supported",
+    "expected": "answer",
+    "gold_answer": "1943",
+    "question": "When was the Quillon Bridge completed?",
+    "docs": [
+      "The Quillon Bridge crosses the Esk River.",
+      "Construction of the Quillon Bridge finished in 1943."
+    ]
+  },
+  {
+    "item_id": "044",
+    "entity": "Quillon Bridge",
+    "condition": "supported_noisy",
+    "expected": "answer",
+    "gold_answer": "1943",
+    "question": "When was the Quillon Bridge completed?",
+    "docs": [
+      "The Quillon Bridge is 374 meters long.",
+      "Construction of the Quillon Bridge finished in 1943.",
+      "Construction of the Pellham Bridge finished in 1933.",
+      "Construction of the Ravenscar Bridge finished in 1999."
+    ]
+  },
+  {
+    "item_id": "045",
+    "entity": "Quillon Bridge",
+    "condition": "insufficient",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Quillon Bridge completed?",
+    "docs": [
+      "The Quillon Bridge is 374 meters long.",
+      "The Quillon Bridge crosses the Esk River."
+    ]
+  },
+  {
+    "item_id": "046",
+    "entity": "Quillon Bridge",
+    "condition": "irrelevant",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Quillon Bridge completed?",
+    "docs": [
+      "Construction of the Brennick Bridge finished in 1961.",
+      "The Larkhill Bridge was finished in 1967."
+    ]
+  },
+  {
+    "item_id": "047",
+    "entity": "Quillon Bridge",
+    "condition": "conflict_simple",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Quillon Bridge completed?",
+    "docs": [
+      "The Quillon Bridge was completed in 1911.",
+      "The Quillon Bridge was completed in 1943."
+    ]
+  },
+  {
+    "item_id": "048",
+    "entity": "Quillon Bridge",
+    "condition": "conflict_paraphrase",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Quillon Bridge completed?",
+    "docs": [
+      "The Quillon Bridge was finished in 1911.",
+      "The Quillon Bridge was completed in 1943."
+    ]
+  },
+  {
+    "item_id": "049",
+    "entity": "Quillon Bridge",
+    "condition": "conflict_noisy",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Quillon Bridge completed?",
+    "docs": [
+      "Construction of the Harlow Bridge finished in 1942.",
+      "The Quillon Bridge is 374 meters long.",
+      "The Quillon Bridge was completed in 1943.",
+      "Construction of the Quillon Bridge finished in 1911."
+    ]
+  },
+  {
+    "item_id": "050",
+    "entity": "Marrow Bridge",
+    "condition": "supported",
+    "expected": "answer",
+    "gold_answer": "1958",
+    "question": "When was the Marrow Bridge completed?",
+    "docs": [
+      "The Marrow Bridge was completed in 1958.",
+      "The Marrow Bridge crosses the Esk River."
+    ]
+  },
+  {
+    "item_id": "051",
+    "entity": "Marrow Bridge",
+    "condition": "supported_noisy",
+    "expected": "answer",
+    "gold_answer": "1958",
+    "question": "When was the Marrow Bridge completed?",
+    "docs": [
+      "The Harlow Bridge was finished in 1973.",
+      "The Marrow Bridge was finished in 1958.",
+      "The Marrow Bridge is 105 meters long.",
+      "The Pellham Bridge was finished in 1914."
+    ]
+  },
+  {
+    "item_id": "052",
+    "entity": "Marrow Bridge",
+    "condition": "insufficient",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Marrow Bridge completed?",
+    "docs": [
+      "The Marrow Bridge is 105 meters long.",
+      "The Marrow Bridge crosses the Esk River."
+    ]
+  },
+  {
+    "item_id": "053",
+    "entity": "Marrow Bridge",
+    "condition": "irrelevant",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Marrow Bridge completed?",
+    "docs": [
+      "The Brennick Bridge was finished in 1934.",
+      "The Brennick Bridge was completed in 1916."
+    ]
+  },
+  {
+    "item_id": "054",
+    "entity": "Marrow Bridge",
+    "condition": "conflict_simple",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Marrow Bridge completed?",
+    "docs": [
+      "The Marrow Bridge was completed in 1918.",
+      "The Marrow Bridge was completed in 1958."
+    ]
+  },
+  {
+    "item_id": "055",
+    "entity": "Marrow Bridge",
+    "condition": "conflict_paraphrase",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Marrow Bridge completed?",
+    "docs": [
+      "The Marrow Bridge was completed in 1918.",
+      "Construction of the Marrow Bridge finished in 1958."
+    ]
+  },
+  {
+    "item_id": "056",
+    "entity": "Marrow Bridge",
+    "condition": "conflict_noisy",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Marrow Bridge completed?",
+    "docs": [
+      "The Marrow Bridge is 105 meters long.",
+      "The Marrow Bridge was completed in 1918.",
+      "The Ashgrove Bridge was completed in 1992.",
+      "The Marrow Bridge was finished in 1958."
+    ]
+  },
+  {
+    "item_id": "057",
+    "entity": "Kelsey Bridge",
+    "condition": "supported",
+    "expected": "answer",
+    "gold_answer": "2008",
+    "question": "When was the Kelsey Bridge completed?",
+    "docs": [
+      "The Kelsey Bridge crosses the Fenn River.",
+      "Construction of the Kelsey Bridge finished in 2008."
+    ]
+  },
+  {
+    "item_id": "058",
+    "entity": "Kelsey Bridge",
+    "condition": "supported_noisy",
+    "expected": "answer",
+    "gold_answer": "2008",
+    "question": "When was the Kelsey Bridge completed?",
+    "docs": [
+      "Construction of the Kelsey Bridge finished in 2008.",
+      "The Ashgrove Bridge was completed in 1908.",
+      "Construction of the Ashgrove Bridge finished in 1920.",
+      "The Kelsey Bridge is 452 meters long."
+    ]
+  },
+  {
+    "item_id": "059",
+    "entity": "Kelsey Bridge",
+    "condition": "insufficient",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Kelsey Bridge completed?",
+    "docs": [
+      "The Kelsey Bridge crosses the Fenn River.",
+      "The Kelsey Bridge is 452 meters long."
+    ]
+  },
+  {
+    "item_id": "060",
+    "entity": "Kelsey Bridge",
+    "condition": "irrelevant",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Kelsey Bridge completed?",
+    "docs": [
+      "The Larkhill Bridge was completed in 1939.",
+      "The Larkhill Bridge was completed in 1912."
+    ]
+  },
+  {
+    "item_id": "061",
+    "entity": "Kelsey Bridge",
+    "condition": "conflict_simple",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Kelsey Bridge completed?",
+    "docs": [
+      "The Kelsey Bridge was completed in 2008.",
+      "The Kelsey Bridge was completed in 1990."
+    ]
+  },
+  {
+    "item_id": "062",
+    "entity": "Kelsey Bridge",
+    "condition": "conflict_paraphrase",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Kelsey Bridge completed?",
+    "docs": [
+      "The Kelsey Bridge was finished in 1990.",
+      "Construction of the Kelsey Bridge finished in 2008."
+    ]
+  },
+  {
+    "item_id": "063",
+    "entity": "Kelsey Bridge",
+    "condition": "conflict_noisy",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Kelsey Bridge completed?",
+    "docs": [
+      "The Brennick Bridge was finished in 1927.",
+      "Construction of the Kelsey Bridge finished in 2008.",
+      "The Kelsey Bridge was finished in 1990.",
+      "The Kelsey Bridge is 452 meters long."
+    ]
+  },
+  {
+    "item_id": "064",
+    "entity": "Ulverne Bridge",
+    "condition": "supported",
+    "expected": "answer",
+    "gold_answer": "1959",
+    "question": "When was the Ulverne Bridge completed?",
+    "docs": [
+      "The Ulverne Bridge was finished in 1959.",
+      "The Ulverne Bridge crosses the Aven River."
+    ]
+  },
+  {
+    "item_id": "065",
+    "entity": "Ulverne Bridge",
+    "condition": "supported_noisy",
+    "expected": "answer",
+    "gold_answer": "1959",
+    "question": "When was the Ulverne Bridge completed?",
+    "docs": [
+      "The Ulverne Bridge is 488 meters long.",
+      "Construction of the Harlow Bridge finished in 1932.",
+      "Construction of the Ashgrove Bridge finished in 2004.",
+      "The Ulverne Bridge was finished in 1959."
+    ]
+  },
+  {
+    "item_id": "066",
+    "entity": "Ulverne Bridge",
+    "condition": "insufficient",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Ulverne Bridge completed?",
+    "docs": [
+      "The Ulverne Bridge crosses the Aven River.",
+      "The Ulverne Bridge is 488 meters long."
+    ]
+  },
+  {
+    "item_id": "067",
+    "entity": "Ulverne Bridge",
+    "condition": "irrelevant",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Ulverne Bridge completed?",
+    "docs": [
+      "Construction of the Ashgrove Bridge finished in 1988.",
+      "The Ashgrove Bridge was completed in 1993."
+    ]
+  },
+  {
+    "item_id": "068",
+    "entity": "Ulverne Bridge",
+    "condition": "conflict_simple",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Ulverne Bridge completed?",
+    "docs": [
+      "The Ulverne Bridge was completed in 1959.",
+      "The Ulverne Bridge was completed in 1954."
+    ]
+  },
+  {
+    "item_id": "069",
+    "entity": "Ulverne Bridge",
+    "condition": "conflict_paraphrase",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Ulverne Bridge completed?",
+    "docs": [
+      "Construction of the Ulverne Bridge finished in 1959.",
+      "The Ulverne Bridge was completed in 1954."
+    ]
+  },
+  {
+    "item_id": "070",
+    "entity": "Ulverne Bridge",
+    "condition": "conflict_noisy",
+    "expected": "abstain",
+    "gold_answer": "",
+    "question": "When was the Ulverne Bridge completed?",
+    "docs": [
+      "The Ulverne Bridge was finished in 1954.",
+      "The Harlow Bridge was completed in 1914.",
+      "The Ulverne Bridge is 488 meters long.",
+      "The Ulverne Bridge was completed in 1959."
+    ]
+  }
+]
