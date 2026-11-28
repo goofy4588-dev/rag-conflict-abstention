@@ -1,4 +1,4 @@
-# RAG conflict abstention experiment
+# RAG-conflict-abstention experiment
 
 Code and data for the paper "Conflicting Evidence in Retrieval-Augmented Generation:
 Prompting versus Extract-and-Compare" (Adithyadev Veliyathuparambil Manoj, student ID 77242).
